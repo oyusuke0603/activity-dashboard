@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-01T13:42+09:00",
+  "updated": "2026-12-01T18:14+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-01 13:42",
+    "at": "2026-12-01 18:14",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-01 13:42",
+    "at": "2026-12-01 18:14",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-01 13:42",
+    "at": "2026-12-01 18:14",
     "status": "ok"
    }
   }
@@ -249,7 +249,7 @@
     "likes": 0
    }
   ],
-  "asof": "2026-12-01 13:42"
+  "asof": "2026-12-01 18:14"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -669,32 +669,32 @@
   ]
  },
  "threads": {
-  "asof": "2026-11-30 06:53 ",
+  "asof": "2026-12-01 13:53 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 152,
-    "avg_views": 932.9,
-    "avg_likes": 4.39,
-    "avg_replies": 0.18
+    "posts": 155,
+    "avg_views": 920.5,
+    "avg_likes": 4.32,
+    "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 185,
-    "avg_views": 657.9,
-    "avg_likes": 4.41,
+    "posts": 186,
+    "avg_views": 657.2,
+    "avg_likes": 4.39,
     "avg_replies": 0.94
    },
    {
     "type": "その他",
-    "posts": 409,
-    "avg_views": 331.4,
-    "avg_likes": 0.71,
-    "avg_replies": 0.22
+    "posts": 420,
+    "avg_views": 335.8,
+    "avg_likes": 0.73,
+    "avg_replies": 0.24
    },
    {
     "type": "note誘導",
-    "posts": 802,
+    "posts": 803,
     "avg_views": 37.1,
     "avg_likes": 0.13,
     "avg_replies": 0
@@ -709,7 +709,7 @@
     "text": "映画『ちいかわ すいぞくかんのひみつ』は2026年夏公開予定だそうです。テレビア"
    },
    {
-    "views": 17839,
+    "views": 17842,
     "likes": 40,
     "posted": "2026-11-27",
     "type": "その他",
@@ -758,7 +758,7 @@
     "text": "ジョブコーチが目指す「就労支援士」という新資格は、実務経験3年が目安で、検定は2"
    },
    {
-    "views": 4995,
+    "views": 4997,
     "likes": 1,
     "posted": "2026-11-27",
     "type": "その他",
@@ -805,15 +805,15 @@
  "github": {
   "repos": [
    {
-    "repo": "threads-auto-post",
-    "description": "Threads自動投稿",
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
     "pushed": "2026-12-01"
    },
    {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
+    "repo": "threads-auto-post",
+    "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
     "pushed": "2026-12-01"
@@ -826,11 +826,18 @@
     "pushed": "2026-12-01"
    },
    {
+    "repo": "lp-samples",
+    "description": "LPデザインサンプル集（架空の店舗・事務所）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-01"
+   },
+   {
     "repo": "activity-dashboard",
     "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-11-30"
+    "pushed": "2026-12-01"
    },
    {
     "repo": "links",
@@ -880,13 +887,6 @@
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-10-25"
-   },
-   {
-    "repo": "lp-samples",
-    "description": "LPデザインサンプル集（架空の店舗・事務所）",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-10-10"
    }
   ],
   "commits_daily": [
@@ -944,69 +944,69 @@
    },
    {
     "date": "2026-12-01",
-    "count": 11
+    "count": 43
    }
   ],
   "recent": [
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
+    "source": "lp-samples",
+    "text": "Add yakitori-matome/index.html"
+   },
+   {
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "移動元を削除 2026-11-30_04"
+    "text": "note: remove 2026-12-01_03.md from 投稿前"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "投稿済みへ移動 2026-11-30_04"
+    "text": "note: move 2026-12-01_03.md to 投稿済み"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "Threadsキュー追加 生活保護基準額"
+    "text": "移動元を削除 2026-12-01_05"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "X投稿文追加 2026-11-30_04"
+    "text": "投稿済みへ移動 2026-12-01_05"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "extend 2026-11-30_04"
+    "text": "Threadsキュー追加 2026-12-01_05"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "add paid draft 2026-11-30_04"
+    "text": "X投稿文追加 2026-12-01_05"
    },
    {
-    "date": "2026-11-30",
-    "source": "activity-dashboard",
-    "text": "auto: update dashboard data"
-   },
-   {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "note無料 2026-11-30_03 を投稿前から削除(投稿済みへ移動)"
+    "text": "移動元を削除 2026-12-01_04"
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "source": "threads-auto-post",
-    "text": "note無料 2026-11-30_03 を投稿済みへ移動"
+    "text": "投稿済みへ移動 2026-12-01_04"
    },
    {
-    "date": "2026-11-30",
-    "source": "links",
-    "text": "Add I-14 (posted, thumb_offset 1500)"
+    "date": "2026-12-01",
+    "source": "threads-auto-post",
+    "text": "Threadsキュー追加 2026-12-01_04"
    },
    {
-    "date": "2026-11-30",
-    "source": "links",
-    "text": "Add reel i14 (isekai debugger ep12)"
+    "date": "2026-12-01",
+    "source": "threads-auto-post",
+    "text": "X投稿文追加 2026-12-01_04"
    },
    {
-    "date": "2026-11-30",
-    "source": "linkedin-auto-post",
-    "text": "Add ep12 YouTube promo"
+    "date": "2026-12-01",
+    "source": "threads-auto-post",
+    "text": "移動元を削除 2026-12-01_03"
    }
   ]
  },
