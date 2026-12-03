@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-03T17:46+09:00",
+  "updated": "2026-12-04T05:10+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-03 17:46",
+    "at": "2026-12-04 05:10",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-03 17:46",
+    "at": "2026-12-04 05:10",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-03 17:46",
+    "at": "2026-12-04 05:10",
     "status": "ok"
    }
   }
@@ -171,7 +171,7 @@
    },
    {
     "date": "2026-12-02",
-    "reach": 1,
+    "reach": 4,
     "new_followers": 0
    }
   ],
@@ -188,8 +188,8 @@
     "date": "2026-11-12",
     "series": "異世界デバッガー",
     "title": "定時で帰れたSEの隣に、大きな旅人が座りました。",
-    "views": 133,
-    "reach": 120,
+    "views": 134,
+    "reach": 121,
     "likes": 0
    },
    {
@@ -220,8 +220,8 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "首席で入ってきた新人は、質問を一つもしませんでした。",
-    "views": 241,
-    "reach": 219,
+    "views": 242,
+    "reach": 221,
     "likes": 0
    },
    {
@@ -229,7 +229,7 @@
     "series": "異世界デバッガー",
     "title": "王都と魔王軍の合同会議は、第300回。",
     "views": 145,
-    "reach": 134,
+    "reach": 135,
     "likes": 1
    },
    {
@@ -237,19 +237,19 @@
     "series": "異世界デバッガー",
     "title": "SEが、自分が転生した理由を調べました。",
     "views": 132,
-    "reach": 119,
+    "reach": 120,
     "likes": 2
    },
    {
     "date": "2026-11-30",
     "series": "異世界デバッガー",
     "title": "王様の噴水を止めてしまったのは、手順書どおりに作業した新人でした",
-    "views": 204,
-    "reach": 166,
+    "views": 205,
+    "reach": 168,
     "likes": 0
    }
   ],
-  "asof": "2026-12-03 17:46"
+  "asof": "2026-12-04 05:10"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -669,33 +669,33 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-02 21:35 ",
+  "asof": "2026-12-04 01:47 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 156,
-    "avg_views": 916.3,
-    "avg_likes": 4.3,
+    "posts": 158,
+    "avg_views": 921.2,
+    "avg_likes": 4.35,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 187,
-    "avg_views": 654.4,
+    "posts": 189,
+    "avg_views": 657.1,
     "avg_likes": 4.37,
-    "avg_replies": 0.94
+    "avg_replies": 0.95
    },
    {
     "type": "その他",
-    "posts": 426,
-    "avg_views": 334.6,
+    "posts": 429,
+    "avg_views": 335,
     "avg_likes": 0.73,
     "avg_replies": 0.24
    },
    {
     "type": "note誘導",
-    "posts": 803,
-    "avg_views": 37.1,
+    "posts": 804,
+    "avg_views": 37,
     "avg_likes": 0.13,
     "avg_replies": 0
    }
@@ -709,7 +709,7 @@
     "text": "映画『ちいかわ すいぞくかんのひみつ』は2026年夏公開予定だそうです。テレビア"
    },
    {
-    "views": 17843,
+    "views": 17844,
     "likes": 40,
     "posted": "2026-11-27",
     "type": "その他",
@@ -758,7 +758,7 @@
     "text": "ジョブコーチが目指す「就労支援士」という新資格は、実務経験3年が目安で、検定は2"
    },
    {
-    "views": 4997,
+    "views": 4998,
     "likes": 1,
     "posted": "2026-11-27",
     "type": "その他",
@@ -809,13 +809,13 @@
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-03"
+    "pushed": "2026-12-04"
    },
    {
-    "repo": "banner-logo-samples",
-    "description": "バナー・ロゴ デザイン見本集（架空店舗）",
-    "visibility": "公開",
-    "language": "HTML",
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
     "pushed": "2026-12-03"
    },
    {
@@ -826,18 +826,18 @@
     "pushed": "2026-12-03"
    },
    {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "repo": "banner-logo-samples",
+    "description": "バナー・ロゴ デザイン見本集（架空店舗）",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-03"
    },
    {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
-    "pushed": "2026-12-02"
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-03"
    },
    {
     "repo": "lp-samples",
@@ -891,10 +891,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-11-20",
-    "count": 42
-   },
-   {
     "date": "2026-11-21",
     "count": 24
    },
@@ -944,69 +940,73 @@
    },
    {
     "date": "2026-12-03",
-    "count": 125
+    "count": 215
+   },
+   {
+    "date": "2026-12-04",
+    "count": 1
    }
   ],
   "recent": [
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_03 to posted"
+    "text": "move 2026-12-03_80.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_03 to posted"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "banner-logo-samples",
-    "text": "Add insurance logo samples (anonymized)"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "banner-logo-samples",
-    "text": "Add logo-insurance-s.png"
-   },
-   {
-    "date": "2026-12-03",
-    "source": "banner-logo-samples",
-    "text": "Add logo-insurance-a.png"
+    "text": "move 2026-12-03_80.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "queue: add 2026-12-03_61"
+    "text": "x post 2026-12-03_80.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "add X post for 2026-12-03_61"
+    "text": "move 2026-12-03_79.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "remove 2026-12-03_61 from drafts"
+    "text": "move 2026-12-03_79.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_61 to posted"
+    "text": "x post 2026-12-03_79.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-03_61"
+    "text": "move 2026-12-03_78.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_60.md"
+    "text": "move 2026-12-03_78.md"
    },
    {
     "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_60.md"
+    "text": "x post 2026-12-03_78.md"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "threads-auto-post",
+    "text": "move 2026-12-03_77.md"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "threads-auto-post",
+    "text": "move 2026-12-03_77.md"
+   },
+   {
+    "date": "2026-12-03",
+    "source": "threads-auto-post",
+    "text": "x post 2026-12-03_77.md"
    }
   ]
  },
