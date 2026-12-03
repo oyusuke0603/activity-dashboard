@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-01T19:08+09:00",
+  "updated": "2026-12-03T13:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-01 19:08",
+    "at": "2026-12-03 13:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-01 19:08",
+    "at": "2026-12-03 13:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-01 19:08",
+    "at": "2026-12-03 13:08",
     "status": "ok"
    }
   }
@@ -19,21 +19,11 @@
  "instagram": {
   "profile": {
    "account": "oyusuke0603",
-   "followers": 252,
+   "followers": 253,
    "following": 598,
    "posts": 286
   },
   "daily": [
-   {
-    "date": "2026-11-01",
-    "reach": 31,
-    "new_followers": 0
-   },
-   {
-    "date": "2026-11-02",
-    "reach": 114,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-03",
     "reach": 4,
@@ -171,7 +161,17 @@
    },
    {
     "date": "2026-11-30",
-    "reach": 159,
+    "reach": 161,
+    "new_followers": 0
+   },
+   {
+    "date": "2026-12-01",
+    "reach": 11,
+    "new_followers": 0
+   },
+   {
+    "date": "2026-12-02",
+    "reach": 1,
     "new_followers": 0
    }
   ],
@@ -212,7 +212,7 @@
     "date": "2026-11-17",
     "series": "闘病記",
     "title": "片目でも、SEです。",
-    "views": 85,
+    "views": 86,
     "reach": 46,
     "likes": 1
    },
@@ -220,7 +220,7 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "首席で入ってきた新人は、質問を一つもしませんでした。",
-    "views": 240,
+    "views": 241,
     "reach": 219,
     "likes": 0
    },
@@ -228,28 +228,28 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "王都と魔王軍の合同会議は、第300回。",
-    "views": 142,
-    "reach": 132,
+    "views": 145,
+    "reach": 134,
     "likes": 1
    },
    {
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "SEが、自分が転生した理由を調べました。",
-    "views": 129,
-    "reach": 117,
+    "views": 132,
+    "reach": 119,
     "likes": 2
    },
    {
     "date": "2026-11-30",
     "series": "異世界デバッガー",
     "title": "王様の噴水を止めてしまったのは、手順書どおりに作業した新人でした",
-    "views": 190,
-    "reach": 156,
+    "views": 204,
+    "reach": 166,
     "likes": 0
    }
   ],
-  "asof": "2026-12-01 19:08"
+  "asof": "2026-12-03 13:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -669,26 +669,26 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-01 13:53 ",
+  "asof": "2026-12-02 21:35 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 155,
-    "avg_views": 920.5,
-    "avg_likes": 4.32,
+    "posts": 156,
+    "avg_views": 916.3,
+    "avg_likes": 4.3,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 186,
-    "avg_views": 657.2,
-    "avg_likes": 4.39,
+    "posts": 187,
+    "avg_views": 654.4,
+    "avg_likes": 4.37,
     "avg_replies": 0.94
    },
    {
     "type": "その他",
-    "posts": 420,
-    "avg_views": 335.8,
+    "posts": 426,
+    "avg_views": 334.6,
     "avg_likes": 0.73,
     "avg_replies": 0.24
    },
@@ -709,7 +709,7 @@
     "text": "映画『ちいかわ すいぞくかんのひみつ』は2026年夏公開予定だそうです。テレビア"
    },
    {
-    "views": 17842,
+    "views": 17843,
     "likes": 40,
     "posted": "2026-11-27",
     "type": "その他",
@@ -809,25 +809,25 @@
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-01"
+    "pushed": "2026-12-03"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-01"
+    "pushed": "2026-12-03"
    },
    {
     "repo": "linkedin-auto-post",
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-01"
+    "pushed": "2026-12-02"
    },
    {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-01"
@@ -891,14 +891,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-11-18",
-    "count": 23
-   },
-   {
-    "date": "2026-11-19",
-    "count": 21
-   },
-   {
     "date": "2026-11-20",
     "count": 42
    },
@@ -944,69 +936,77 @@
    },
    {
     "date": "2026-12-01",
-    "count": 103
+    "count": 170
+   },
+   {
+    "date": "2026-12-02",
+    "count": 149
+   },
+   {
+    "date": "2026-12-03",
+    "count": 17
    }
   ],
   "recent": [
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "queue: add note 2026-12-01_26"
+    "text": "note: remove 2026-12-02_09.md from pending"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "remove from 投稿前"
+    "text": "note: move 2026-12-02_09.md to posted"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "move published 2026-12-01_26"
+    "text": "有料下書き追加 2026-12-03_40.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "add X post 2026-12-01_26"
+    "text": "有料下書き追加 2026-12-03_39.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-01_26"
+    "text": "有料下書き追加 2026-12-03_38.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_25.md"
+    "text": "有料下書き追加 2026-12-03_37.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_24.md"
+    "text": "有料下書き追加 2026-12-03_36.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_23.md"
+    "text": "有料下書き追加 2026-12-03_35.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_22.md"
+    "text": "有料下書き追加 2026-12-03_34.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_21.md"
+    "text": "有料下書き追加 2026-12-03_33.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_20.md"
+    "text": "有料下書き追加 2026-12-03_32.md"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "source": "threads-auto-post",
-    "text": "有料下書き追加 2026-12-01_19.md"
+    "text": "有料下書き追加 2026-12-03_31.md"
    }
   ]
  },
