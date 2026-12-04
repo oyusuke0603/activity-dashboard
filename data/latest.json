@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-04T05:10+09:00",
+  "updated": "2026-12-04T12:57+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-04 05:10",
+    "at": "2026-12-04 12:57",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-04 05:10",
+    "at": "2026-12-04 12:57",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-04 05:10",
+    "at": "2026-12-04 12:57",
     "status": "ok"
    }
   }
@@ -24,11 +24,6 @@
    "posts": 286
   },
   "daily": [
-   {
-    "date": "2026-11-03",
-    "reach": 4,
-    "new_followers": 1
-   },
    {
     "date": "2026-11-04",
     "reach": 7,
@@ -173,17 +168,14 @@
     "date": "2026-12-02",
     "reach": 4,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-03",
+    "reach": 3,
+    "new_followers": 0
    }
   ],
   "reels": [
-   {
-    "date": "2026-11-03",
-    "series": "異世界デバッガー",
-    "title": "休日の夜、王都の術式が一斉に止まりました。",
-    "views": 134,
-    "reach": 121,
-    "likes": 1
-   },
    {
     "date": "2026-11-12",
     "series": "異世界デバッガー",
@@ -249,7 +241,7 @@
     "likes": 0
    }
   ],
-  "asof": "2026-12-04 05:10"
+  "asof": "2026-12-04 12:57"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -805,10 +797,24 @@
  "github": {
   "repos": [
    {
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-04"
+   },
+   {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
+    "pushed": "2026-12-04"
+   },
+   {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-04"
    },
    {
@@ -819,22 +825,8 @@
     "pushed": "2026-12-03"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-03"
-   },
-   {
     "repo": "banner-logo-samples",
     "description": "バナー・ロゴ デザイン見本集（架空店舗）",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-03"
-   },
-   {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-03"
@@ -944,69 +936,69 @@
    },
    {
     "date": "2026-12-04",
-    "count": 1
+    "count": 88
    }
   ],
   "recent": [
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_80.md"
+    "text": "move 2026-12-04_220.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_80.md"
+    "text": "move 2026-12-04_220.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-03_80.md"
+    "text": "x post 2026-12-04_220.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_79.md"
+    "text": "move 2026-12-04_219.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_79.md"
+    "text": "move 2026-12-04_219.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-03_79.md"
+    "text": "x post 2026-12-04_219.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_78.md"
+    "text": "move 2026-12-04_218.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_78.md"
+    "text": "move 2026-12-04_218.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-03_78.md"
+    "text": "x post 2026-12-04_218.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_77.md"
+    "text": "move 2026-12-04_217.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "move 2026-12-03_77.md"
+    "text": "move 2026-12-04_217.md"
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-03_77.md"
+    "text": "x post 2026-12-04_217.md"
    }
   ]
  },
