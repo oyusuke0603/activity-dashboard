@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-04T16:29+09:00",
+  "updated": "2026-12-05T19:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-04 16:29",
+    "at": "2026-12-05 19:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-04 16:29",
+    "at": "2026-12-05 19:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-04 16:29",
+    "at": "2026-12-05 19:08",
     "status": "ok"
    }
   }
@@ -24,11 +24,6 @@
    "posts": 286
   },
   "daily": [
-   {
-    "date": "2026-11-04",
-    "reach": 7,
-    "new_followers": 1
-   },
    {
     "date": "2026-11-05",
     "reach": 7,
@@ -171,6 +166,11 @@
    },
    {
     "date": "2026-12-03",
+    "reach": 5,
+    "new_followers": 0
+   },
+   {
+    "date": "2026-12-04",
     "reach": 3,
     "new_followers": 0
    }
@@ -220,8 +220,8 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "王都と魔王軍の合同会議は、第300回。",
-    "views": 145,
-    "reach": 135,
+    "views": 146,
+    "reach": 137,
     "likes": 1
    },
    {
@@ -236,12 +236,12 @@
     "date": "2026-11-30",
     "series": "異世界デバッガー",
     "title": "王様の噴水を止めてしまったのは、手順書どおりに作業した新人でした",
-    "views": 205,
-    "reach": 168,
+    "views": 206,
+    "reach": 169,
     "likes": 0
    }
   ],
-  "asof": "2026-12-04 16:29"
+  "asof": "2026-12-05 19:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -661,32 +661,32 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-04 01:47 ",
+  "asof": "2026-12-05 07:06 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 158,
-    "avg_views": 921.2,
-    "avg_likes": 4.35,
+    "posts": 159,
+    "avg_views": 920,
+    "avg_likes": 4.33,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 189,
-    "avg_views": 657.1,
-    "avg_likes": 4.37,
+    "posts": 191,
+    "avg_views": 652.8,
+    "avg_likes": 4.32,
     "avg_replies": 0.95
    },
    {
     "type": "その他",
-    "posts": 429,
-    "avg_views": 335,
+    "posts": 433,
+    "avg_views": 333.1,
     "avg_likes": 0.73,
-    "avg_replies": 0.24
+    "avg_replies": 0.25
    },
    {
     "type": "note誘導",
-    "posts": 804,
+    "posts": 805,
     "avg_views": 37,
     "avg_likes": 0.13,
     "avg_replies": 0
@@ -801,13 +801,27 @@
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-04"
+    "pushed": "2026-12-05"
    },
    {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
+    "pushed": "2026-12-05"
+   },
+   {
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-05"
+   },
+   {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-04"
    },
    {
@@ -818,22 +832,8 @@
     "pushed": "2026-12-04"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-04"
-   },
-   {
     "repo": "banner-logo-samples",
     "description": "バナー・ロゴ デザイン見本集（架空店舗）",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-04"
-   },
-   {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-04"
@@ -882,10 +882,6 @@
    }
   ],
   "commits_daily": [
-   {
-    "date": "2026-11-21",
-    "count": 24
-   },
    {
     "date": "2026-11-22",
     "count": 30
@@ -936,69 +932,73 @@
    },
    {
     "date": "2026-12-04",
-    "count": 142
+    "count": 159
+   },
+   {
+    "date": "2026-12-05",
+    "count": 83
    }
   ],
   "recent": [
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "note公開済み: remove 2026-12-03_09.md"
+    "text": "queue: fix separator"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "note公開済み: move 2026-12-03_09.md"
+    "text": "queue: add 2026-12-05_04"
    },
    {
-    "date": "2026-12-04",
-    "source": "bm-pm06j4vwds",
-    "text": "add hatena blog"
+    "date": "2026-12-05",
+    "source": "threads-auto-post",
+    "text": "add X post 2026-12-05_04"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_310.md"
+    "text": "remove posted draft 2026-12-05_04"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_310.md"
+    "text": "move 2026-12-05_04 to posted"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-04_310.md"
+    "text": "add 2026-12-05_460"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_309.md"
+    "text": "add 2026-12-05_459"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_309.md"
+    "text": "add 2026-12-05_458"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-04_309.md"
+    "text": "add 2026-12-05_457"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_308.md"
+    "text": "add 2026-12-05_456"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "move 2026-12-04_308.md"
+    "text": "add 2026-12-05_455"
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "threads-auto-post",
-    "text": "x post 2026-12-04_308.md"
+    "text": "add 2026-12-05_454"
    }
   ]
  },
