@@ -239,7 +239,7 @@
       kpi('note ページビュー', N.format(nt.summary.pageviews), `インプレッション ${N.format(nt.summary.impressions)}`),
       kpi('Instagram フォロワー', N.format(ig.profile.followers), `30日の新規 +${sum(ig.daily, (x) => x.new_followers)}`),
       kpi('YouTube 視聴回数', N.format(yt.total.views), `再生時間 ${F1.format(yt.total.watch_hours)}時間`),
-      kpi('TikTok 動画再生(7日)', N.format(sum(tk.daily, (x) => x.views)), `プロフィール表示 ${sum(tk.daily, (x) => x.profile_views)}`),
+      kpi('TikTok 動画再生(7日)', N.format(sum(tk.daily, (x) => x.views)), `フォロワー ${N.format(tk.profile.followers)}・いいね合計 ${N.format(tk.profile.likes)}(${md(tk.profile.asof)}時点)`),
       kpi('GitHub コミット(7日)', N.format(commits7), `リポジトリ ${gh.repos.length}`)
     );
 

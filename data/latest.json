@@ -1061,7 +1061,13 @@
     "comments": 0,
     "shares": 0
    }
-  ]
+  ],
+  "profile": {
+   "followers": 758,
+   "following": 842,
+   "likes": 235,
+   "asof": "2026-12-10"
+  }
  },
  "threads_account": {
   "asof": "2026-11-27",
