@@ -1003,50 +1003,26 @@
   ]
  },
  "tiktok": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-10",
   "daily": [
    {
-    "date": "2026-11-20",
-    "views": 15,
+    "date": "2026-12-02",
+    "views": 14,
     "profile_views": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0
    },
    {
-    "date": "2026-11-21",
-    "views": 6,
+    "date": "2026-12-03",
+    "views": 9,
     "profile_views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
    {
-    "date": "2026-11-22",
-    "views": 10,
-    "profile_views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "date": "2026-11-23",
-    "views": 8,
-    "profile_views": 1,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "date": "2026-11-24",
-    "views": 11,
-    "profile_views": 1,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "date": "2026-11-25",
+    "date": "2026-12-04",
     "views": 13,
     "profile_views": 1,
     "likes": 0,
@@ -1054,9 +1030,33 @@
     "shares": 0
    },
    {
-    "date": "2026-11-26",
-    "views": 181,
+    "date": "2026-12-05",
+    "views": 24,
     "profile_views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-06",
+    "views": 16,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-07",
+    "views": 24,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-08",
+    "views": 18,
+    "profile_views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0
