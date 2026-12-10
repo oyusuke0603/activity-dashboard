@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-10T19:08+09:00",
+  "updated": "2026-12-11T07:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-10 19:08",
+    "at": "2026-12-11 07:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-10 19:08",
+    "at": "2026-12-11 07:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-10 19:08",
+    "at": "2026-12-11 07:08",
     "status": "ok"
    }
   }
@@ -19,8 +19,8 @@
  "instagram": {
   "profile": {
    "account": "oyusuke0603",
-   "followers": 253,
-   "following": 602,
+   "followers": 254,
+   "following": 601,
    "posts": 286
   },
   "daily": [
@@ -212,8 +212,8 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "首席で入ってきた新人は、質問を一つもしませんでした。",
-    "views": 243,
-    "reach": 222,
+    "views": 244,
+    "reach": 223,
     "likes": 0
    },
    {
@@ -241,7 +241,7 @@
     "likes": 0
    }
   ],
-  "asof": "2026-12-10 19:08"
+  "asof": "2026-12-11 07:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -801,6 +801,13 @@
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
+    "pushed": "2026-12-11"
+   },
+   {
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-10"
    },
    {
@@ -820,13 +827,6 @@
    {
     "repo": "portfolio",
     "description": "小川祐介 ポートフォリオサイト",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-10"
-   },
-   {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-10"
@@ -883,10 +883,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-11-27",
-    "count": 8
-   },
-   {
     "date": "2026-11-28",
     "count": 25
    },
@@ -916,15 +912,15 @@
    },
    {
     "date": "2026-12-05",
-    "count": 15
+    "count": 7
    },
    {
     "date": "2026-12-06",
-    "count": 19
+    "count": 7
    },
    {
     "date": "2026-12-07",
-    "count": 116
+    "count": 37
    },
    {
     "date": "2026-12-08",
@@ -936,69 +932,73 @@
    },
    {
     "date": "2026-12-10",
-    "count": 275
+    "count": 280
+   },
+   {
+    "date": "2026-12-11",
+    "count": 96
    }
   ],
   "recent": [
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_09.md"
+    "text": "move 2026-10-24_08.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_09.md"
+    "text": "move 2026-10-24_08.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-21_09.md"
+    "text": "x post 2026-10-24_08.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_08.md"
+    "text": "move 2026-10-24_07.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_08.md"
+    "text": "move 2026-10-24_07.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-21_08.md"
+    "text": "x post 2026-10-24_07.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_07.md"
+    "text": "move 2026-10-24_06.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_07.md"
+    "text": "move 2026-10-24_06.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-21_07.md"
+    "text": "x post 2026-10-24_06.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_06.md"
+    "text": "move 2026-10-24_05.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-21_06.md"
+    "text": "move 2026-10-24_05.md"
    },
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-21_06.md"
+    "text": "x post 2026-10-24_05.md"
    }
   ]
  },
