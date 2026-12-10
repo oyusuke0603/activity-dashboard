@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-09T19:08+09:00",
+  "updated": "2026-12-10T14:24+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-09 19:08",
+    "at": "2026-12-10 14:24",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-09 19:08",
+    "at": "2026-12-10 14:24",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-09 19:08",
+    "at": "2026-12-10 14:24",
     "status": "ok"
    }
   }
@@ -24,11 +24,6 @@
    "posts": 286
   },
   "daily": [
-   {
-    "date": "2026-11-09",
-    "reach": 6,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-10",
     "reach": 5,
@@ -173,6 +168,11 @@
     "date": "2026-12-08",
     "reach": 4,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-09",
+    "reach": 4,
+    "new_followers": 0
    }
   ],
   "reels": [
@@ -228,20 +228,20 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "SEが、自分が転生した理由を調べました。",
-    "views": 137,
-    "reach": 123,
+    "views": 138,
+    "reach": 124,
     "likes": 2
    },
    {
     "date": "2026-11-30",
     "series": "異世界デバッガー",
     "title": "王様の噴水を止めてしまったのは、手順書どおりに作業した新人でした",
-    "views": 208,
-    "reach": 171,
+    "views": 209,
+    "reach": 172,
     "likes": 0
    }
   ],
-  "asof": "2026-12-09 19:08"
+  "asof": "2026-12-10 14:24"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -661,28 +661,28 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-09 09:54 ",
+  "asof": "2026-12-10 14:11 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 163,
-    "avg_views": 906.4,
-    "avg_likes": 4.23,
+    "posts": 164,
+    "avg_views": 903.5,
+    "avg_likes": 4.22,
     "avg_replies": 0.2
    },
    {
     "type": "問いかけ",
-    "posts": 194,
-    "avg_views": 651.8,
-    "avg_likes": 4.28,
+    "posts": 195,
+    "avg_views": 649.7,
+    "avg_likes": 4.26,
     "avg_replies": 0.95
    },
    {
     "type": "その他",
-    "posts": 477,
-    "avg_views": 327.8,
-    "avg_likes": 0.77,
-    "avg_replies": 0.31
+    "posts": 483,
+    "avg_views": 327.9,
+    "avg_likes": 0.76,
+    "avg_replies": 0.32
    },
    {
     "type": "note誘導",
@@ -801,13 +801,27 @@
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-09"
+    "pushed": "2026-12-10"
    },
    {
-    "repo": "bm-pm06j4vwds",
-    "description": "bookmarks",
+    "repo": "portfolio",
+    "description": "小川祐介 ポートフォリオサイト",
     "visibility": "公開",
     "language": "HTML",
+    "pushed": "2026-12-10"
+   },
+   {
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-10"
+   },
+   {
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
     "pushed": "2026-12-09"
    },
    {
@@ -818,17 +832,10 @@
     "pushed": "2026-12-09"
    },
    {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "repo": "bm-pm06j4vwds",
+    "description": "bookmarks",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-09"
-   },
-   {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
     "pushed": "2026-12-09"
    },
    {
@@ -867,13 +874,6 @@
     "pushed": "2026-10-29"
    },
    {
-    "repo": "portfolio",
-    "description": "小川祐介 ポートフォリオサイト",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-10-27"
-   },
-   {
     "repo": "game-demos",
     "description": "ブラウザゲーム無料体験版まとめページ (GitHub Pages)",
     "visibility": "公開",
@@ -882,10 +882,6 @@
    }
   ],
   "commits_daily": [
-   {
-    "date": "2026-11-26",
-    "count": 7
-   },
    {
     "date": "2026-11-27",
     "count": 8
@@ -916,11 +912,11 @@
    },
    {
     "date": "2026-12-04",
-    "count": 135
+    "count": 10
    },
    {
     "date": "2026-12-05",
-    "count": 270
+    "count": 177
    },
    {
     "date": "2026-12-06",
@@ -936,69 +932,73 @@
    },
    {
     "date": "2026-12-09",
-    "count": 371
+    "count": 485
+   },
+   {
+    "date": "2026-12-10",
+    "count": 108
    }
   ],
   "recent": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "remove wrong x post 2026-10-15_11.md"
+    "text": "move 2026-10-16_11.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_11.md"
+    "text": "move 2026-10-16_11.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_11.md"
+    "text": "x post 2026-10-16_11.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "remove wrong x post 2026-10-15_10.md"
+    "text": "move 2026-10-16_10.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_10.md"
+    "text": "move 2026-10-16_10.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_10.md"
+    "text": "x post 2026-10-16_10.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "remove wrong x post 2026-10-15_09.md"
+    "text": "move 2026-10-16_09.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_09.md"
+    "text": "move 2026-10-16_09.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_09.md"
+    "text": "x post 2026-10-16_09.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "remove wrong x post 2026-10-15_08.md"
+    "text": "move 2026-10-16_08.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_08.md"
+    "text": "move 2026-10-16_08.md"
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "threads-auto-post",
-    "text": "restore 2026-10-15_08.md"
+    "text": "x post 2026-10-16_08.md"
    }
   ]
  },
