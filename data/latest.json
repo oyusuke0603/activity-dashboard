@@ -465,22 +465,28 @@
   ]
  },
  "note": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-11 15:52",
   "summary": {
-   "impressions": 86688,
-   "pageviews": 5017,
-   "likes": 374,
+   "impressions": 103278,
+   "pageviews": 5251,
+   "likes": 349,
    "comments": 5,
-   "sales": 300,
+   "sales": 600,
    "unpaid": 800,
-   "this_month": 300
+   "this_month": 0
   },
   "sales": [
    {
-    "month": "2026年11月",
-    "amount": 300,
+    "month": "2026年12月",
+    "amount": 0,
     "fees": null,
     "status": "今月分(集計中)"
+   },
+   {
+    "month": "2026年11月",
+    "amount": 600,
+    "fees": null,
+    "status": "確定(2件)"
    },
    {
     "month": "2026年10月",
