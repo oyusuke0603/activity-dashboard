@@ -1,0 +1,35 @@
+name: update-public-sns
+
+# YouTube と TikTok の公開ページの数字を1日1回取る(鍵もログインも不要)。
+# 毎朝 6:40(日本時間)。パソコンが切れていても動く。
+on:
+  schedule:
+    - cron: "40 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 公開ページの数字を取る
+        run: node scripts/update-public.mjs
+      - name: 変更があればコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git diff --cached --quiet && exit 0
+          git commit -m "auto: YouTube・TikTok の公開ページの数字"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 20; done
+          exit 1

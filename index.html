@@ -230,7 +230,7 @@
     const src = d.meta.sources || {};
     const chips = document.getElementById('chips');
     [['GitHub', src.github], ['Threads', src.threads], ['Instagram', src.instagram]].forEach(([n, s]) => chips.append(chip(n, s)));
-    [['note', nt.asof], ['Amazon', am.asof], ['YouTube', yt.public ? yt.public.asof : yt.asof], ['TikTok', tk.asof]].forEach(([n, a]) => chips.append(chip(n, { status: 'ok', label: '手動 ' + md(String(a).slice(0, 10)) })));
+    [['note', nt.asof], ['Amazon', am.asof], ['YouTube', yt.public ? yt.public.asof : yt.asof, yt.public && yt.public.status], ['TikTok', tk.asof]].forEach(([n, a, auto]) => chips.append(chip(n, { status: auto === 'error' ? 'error' : 'ok', label: (auto ? '自動 ' : '手動 ') + md(String(a).slice(0, 10)) })));
 
     const commits7 = sum((gh.commits_daily || []).slice(-7), (x) => x.count);
     document.getElementById('kpis').append(
@@ -294,7 +294,7 @@
     );
 
 
-    document.getElementById('foot').textContent = '自動更新: GitHub・Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。手動更新: note・Amazon・YouTube・TikTok。';
+    document.getElementById('foot').textContent = '自動更新: GitHub・Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。YouTube の登録者・再生数と TikTok のフォロワーなどは公開ページから1日1回。手動更新: note・Amazon・YouTube Studio の数字・TikTok の日別の数字。';
   }).catch((e) => { document.getElementById('stamp').textContent = 'データを読み込めませんでした: ' + e.message; });
 
   const root = document.documentElement;
