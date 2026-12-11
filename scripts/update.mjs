@@ -87,6 +87,12 @@ await step('threads', async () => {
   data.threads.types = section('型別').map(([type, posts, v, l, rp]) => ({ type, posts: +posts, avg_views: +v, avg_likes: +l, avg_replies: +rp }));
   data.threads.top = section('views上位').slice(0, 10).map(([views, likes, posted, type, text]) => ({ views: +views, likes: +likes, posted: posted.slice(0, 10), type, text }));
   data.threads.asof = (md.match(/更新\(JST\): ([0-9: -]+)/) || [])[1] || stamp();
+  // アカウント全体の数字(threads-auto-post が毎日 23:30 に書く)。まだなければ前回のまま。
+  try {
+    data.threads_auto = JSON.parse(await gh(`/repos/${OWNER}/threads-auto-post/contents/account_insights.json`, true));
+  } catch (e) {
+    console.log('Threads アカウント全体の自動集計はまだありません:', e.message);
+  }
 });
 
 await step('instagram', async () => {
