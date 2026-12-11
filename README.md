@@ -8,7 +8,7 @@ GitHub Pages で公開する、活動状況のダッシュボードです。画�
 | 項目 | 取得元 | 必要な Secret |
 |---|---|---|
 | GitHub | GitHub API | `DASH_GH_TOKEN` |
-| Threads | threads-auto-post の `insights_summary.md` | `DASH_GH_TOKEN` |
+| Threads | threads-auto-post の `insights_summary.md` と `account_insights.json`(アカウント全体、毎日23:30) | `DASH_GH_TOKEN` |
 | Instagram | Windsor.ai の API | `WINDSOR_API_KEY`(なければ前回の値のまま) |
 
 `DASH_GH_TOKEN` は、自分の全リポジトリの Contents を読める個人用アクセストークン(fine-grained)です。

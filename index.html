@@ -263,6 +263,10 @@
         card('Threads 閲覧者の年齢', '閲覧者の割合(%)', pie(d.threads_account.age, 'age', 'pct', { fmtX: String })),
         card('Threads 閲覧者の関心・地域', `最もアクティブ: ${d.threads_account.peak}`, table([{ t: '関心・コミュニティ', k: 'name' }, { t: '閲覧者', k: 'viewers', num: 1, bar: 1, f: N.format }], d.threads_account.interests))
       ] : []),
+      ...(d.threads_auto ? [
+        card('Threads アカウント全体(自動)', `${d.threads_auto.period}。前の30日との比較。Threads から毎日自動で取得(${d.threads_auto.asof})`, table([{ t: '指標', k: 'k' }, { t: '数', k: 'v', num: 1, f: N.format }, { t: '前期間比', k: 'c', num: 1 }], d.threads_auto.summary)),
+        ...(d.threads_auto.age && d.threads_auto.age.length ? [card('Threads フォロワーの年齢', 'フォロワーの割合(%)', pie(d.threads_auto.age, 'age', 'pct', { fmtX: String }))] : [])
+      ] : []),
       card('Threads 型別の反応', `${N.format(totalPosts)}件(${th.asof} 時点)`, table([{ t: '型', k: 'type' }, { t: '件数', k: 'posts', num: 1 }, { t: '平均views', k: 'avg_views', num: 1, bar: 1, f: F1.format }, { t: '平均いいね', k: 'avg_likes', num: 1 }], th.types)),
       card('Threads views 上位', '冒頭の一部', table([{ t: '投稿', k: 'text', f: (v, r) => `${md(r.posted)} ${v}` }, { t: 'views', k: 'views', num: 1, f: N.format }, { t: 'いいね', k: 'likes', num: 1 }], th.top)),
       card('TikTok 日別の動画再生', `1日が7日合計に占める割合。TikTok Studio の CSV から(${tk.asof})`, pie(tk.daily, 'date', 'views')),
@@ -284,7 +288,7 @@
     );
 
 
-    document.getElementById('foot').textContent = '自動更新: GitHub・Threads・Instagram(3時間ごと)。手動更新: note・Amazon・YouTube・TikTok。';
+    document.getElementById('foot').textContent = '自動更新: GitHub・Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。手動更新: note・Amazon・YouTube・TikTok。';
   }).catch((e) => { document.getElementById('stamp').textContent = 'データを読み込めませんでした: ' + e.message; });
 
   const root = document.documentElement;
