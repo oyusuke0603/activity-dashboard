@@ -85,7 +85,7 @@
   </header>
 </div>
 <nav class="jump"><div class="in">
-  <a href="#revenue">売上</a><a href="#sns">SNS</a><a href="#youtube">YouTube</a><a href="github.html">GitHub</a>
+  <a href="#revenue">売上</a><a href="#sns">SNS</a><a href="#youtube">YouTube</a>
 </div></nav>
 <main class="wrap">
   <div class="kpis" id="kpis"></div>
@@ -106,12 +106,6 @@
     <h2>YouTube</h2>
     <p class="sub" id="youtube-sub"></p>
     <div class="grid" id="youtube-grid"></div>
-  </section>
-
-  <section class="blk" id="dev">
-    <h2>GitHub</h2>
-    <p class="sub">過去14日のコミットと、リポジトリの更新状況。</p>
-    <div class="grid" id="dev-grid"></div>
   </section>
 
   <footer id="foot"></footer>
@@ -229,18 +223,16 @@
 
     const src = d.meta.sources || {};
     const chips = document.getElementById('chips');
-    [['GitHub', src.github], ['Threads', src.threads], ['Instagram', src.instagram]].forEach(([n, s]) => chips.append(chip(n, s)));
+    [['Threads', src.threads], ['Instagram', src.instagram]].forEach(([n, s]) => chips.append(chip(n, s)));
     [['note', nt.asof], ['Amazon', am.asof], ['YouTube', yt.public ? yt.public.asof : yt.asof, yt.public && yt.public.status], ['TikTok', tk.asof]].forEach(([n, a, auto]) => chips.append(chip(n, { status: auto === 'error' ? 'error' : 'ok', label: (auto ? '自動 ' : '手動 ') + md(String(a).slice(0, 10)) })));
 
-    const commits7 = sum((gh.commits_daily || []).slice(-7), (x) => x.count);
     document.getElementById('kpis').append(
       kpi('note 売上(28日)', yen(nt.summary.sales), `未振込 ${yen(nt.summary.unpaid)}`),
       kpi('Amazon 紹介料(30日)', yen(am.summary.fee_30d), `クリック ${N.format(am.summary.clicks_30d)}`),
       kpi('note ページビュー', N.format(nt.summary.pageviews), `インプレッション ${N.format(nt.summary.impressions)}`),
       kpi('Instagram フォロワー', N.format(ig.profile.followers), `30日の新規 +${sum(ig.daily, (x) => x.new_followers)}`),
       (yt.public ? kpi('YouTube 再生数(累計)', N.format(yt.public.views), `登録者 ${yt.public.subs}人(${md(yt.public.asof)} 公開ページ)`) : kpi('YouTube 視聴回数', N.format(yt.total.views), `再生時間 ${F1.format(yt.total.watch_hours)}時間`)),
-      kpi('TikTok 動画再生(7日)', N.format(sum(tk.daily, (x) => x.views)), `フォロワー ${N.format(tk.profile.followers)}・いいね合計 ${N.format(tk.profile.likes)}(${md(tk.profile.asof)}時点)`),
-      kpi('GitHub コミット(7日)', N.format(commits7), `リポジトリ ${gh.repos.length}`)
+      kpi('TikTok 動画再生(7日)', N.format(sum(tk.daily, (x) => x.views)), `フォロワー ${N.format(tk.profile.followers)}・いいね合計 ${N.format(tk.profile.likes)}(${md(tk.profile.asof)}時点)`)
     );
 
     document.getElementById('revenue-sub').textContent = `note は ${nt.asof} 集計、Amazon アソシエイトは ${am.asof} 時点。`;
@@ -287,14 +279,8 @@
       card('動画別(Studio)', `${yt.asof} 時点。クリック率はサムネイルの表示に対する割合`, table([{ t: '動画', k: 'title' }, { t: '視聴', k: 'views', num: 1, f: N.format }, { t: '表示', k: 'impressions', num: 1, f: N.format }, { t: 'CTR %', k: 'ctr', num: 1, f: (v) => Number(v).toFixed(2) }], yt.videos))
     );
 
-    document.getElementById('dev-grid').append(
-      card('日別コミット', '全リポジトリ合計(ボット・自動生成を含む)。コミットの多い上位7日と、その他', pie(gh.commits_daily, 'date', 'count')),
-      card('最近の動き', '手作業のコミット', table([{ t: '日', k: 'date', f: md }, { t: '場所', k: 'source', tag: 1 }, { t: '内容', k: 'text' }], gh.recent)),
-      card('リポジトリ(保管場所)', '最終更新の新しい順。上が何のサイトか、下が英語の名前', table([{ t: '何のサイト?', k: 'repo', f: (v, r) => JA[v] || r.description || v, sub: (v) => v }, { t: '公開', k: 'visibility' }, { t: '最終更新', k: 'pushed', f: md }], gh.repos))
-    );
 
-
-    document.getElementById('foot').textContent = '自動更新: GitHub・Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。YouTube の登録者・再生数と TikTok のフォロワーなどは公開ページから1日1回。手動更新: note・Amazon・YouTube Studio の数字・TikTok の日別の数字。';
+    document.getElementById('foot').textContent = '自動更新: Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。YouTube の登録者・再生数と TikTok のフォロワーなどは公開ページから1日1回。手動更新: note・Amazon・YouTube Studio の数字・TikTok の日別の数字。';
   }).catch((e) => { document.getElementById('stamp').textContent = 'データを読み込めませんでした: ' + e.message; });
 
   const root = document.documentElement;
