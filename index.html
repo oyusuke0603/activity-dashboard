@@ -230,7 +230,7 @@
     const src = d.meta.sources || {};
     const chips = document.getElementById('chips');
     [['GitHub', src.github], ['Threads', src.threads], ['Instagram', src.instagram]].forEach(([n, s]) => chips.append(chip(n, s)));
-    [['note', nt.asof], ['Amazon', am.asof], ['YouTube', yt.asof], ['TikTok', tk.asof]].forEach(([n, a]) => chips.append(chip(n, { status: 'ok', label: '手動 ' + md(String(a).slice(0, 10)) })));
+    [['note', nt.asof], ['Amazon', am.asof], ['YouTube', yt.public ? yt.public.asof : yt.asof], ['TikTok', tk.asof]].forEach(([n, a]) => chips.append(chip(n, { status: 'ok', label: '手動 ' + md(String(a).slice(0, 10)) })));
 
     const commits7 = sum((gh.commits_daily || []).slice(-7), (x) => x.count);
     document.getElementById('kpis').append(
@@ -238,7 +238,7 @@
       kpi('Amazon 紹介料(30日)', yen(am.summary.fee_30d), `クリック ${N.format(am.summary.clicks_30d)}`),
       kpi('note ページビュー', N.format(nt.summary.pageviews), `インプレッション ${N.format(nt.summary.impressions)}`),
       kpi('Instagram フォロワー', N.format(ig.profile.followers), `30日の新規 +${sum(ig.daily, (x) => x.new_followers)}`),
-      kpi('YouTube 視聴回数', N.format(yt.total.views), `再生時間 ${F1.format(yt.total.watch_hours)}時間`),
+      (yt.public ? kpi('YouTube 再生数(累計)', N.format(yt.public.views), `登録者 ${yt.public.subs}人(${md(yt.public.asof)} 公開ページ)`) : kpi('YouTube 視聴回数', N.format(yt.total.views), `再生時間 ${F1.format(yt.total.watch_hours)}時間`)),
       kpi('TikTok 動画再生(7日)', N.format(sum(tk.daily, (x) => x.views)), `フォロワー ${N.format(tk.profile.followers)}・いいね合計 ${N.format(tk.profile.likes)}(${md(tk.profile.asof)}時点)`),
       kpi('GitHub コミット(7日)', N.format(commits7), `リポジトリ ${gh.repos.length}`)
     );
@@ -274,11 +274,17 @@
       card('Instagram リール一覧', '公開順', table([{ t: '日', k: 'date', f: md }, { t: '内容', k: 'title' }, { t: '再生', k: 'views', num: 1, f: N.format }, { t: 'いいね', k: 'likes', num: 1 }], ig.reels))
     );
 
-    document.getElementById('youtube-sub').textContent = `YouTube Studio の CSV から(${yt.asof})。視聴回数のあった動画のみ。`;
+    document.getElementById('youtube-sub').textContent = yt.public ? `再生数と登録者はチャンネルの公開ページから(${yt.public.asof})。表示回数・クリック率・再生時間は YouTube Studio の CSV から(${yt.asof})。` : `YouTube Studio の CSV から(${yt.asof})。視聴回数のあった動画のみ。`;
     const ys = Object.values(yt.videos.reduce((m, v) => { const g = m[v.series] ??= { series: v.series, videos: 0, views: 0, hours: 0 }; g.videos++; g.views += +v.views; g.hours += +v.watch_hours; return m; }, {})).map((g) => ({ ...g, avg: g.views / g.videos })).sort((a, b) => b.views - a.views);
+    const yp = yt.public;
+    const yps = yp ? Object.values(yp.videos.reduce((m, v) => { const g = m[v.series] ??= { series: v.series, videos: 0, views: 0 }; g.videos++; g.views += +v.views; return m; }, {})).map((g) => ({ ...g, avg: g.views / g.videos })).sort((a, b) => b.views - a.views) : [];
     document.getElementById('youtube-grid').append(
-      card('シリーズ別', '', table([{ t: 'シリーズ', k: 'series' }, { t: '本数', k: 'videos', num: 1 }, { t: '視聴', k: 'views', num: 1, bar: 1, f: N.format }, { t: '1本あたり', k: 'avg', num: 1, f: F1.format }, { t: '時間', k: 'hours', num: 1, f: F1.format }], ys)),
-      card('動画別', 'クリック率はサムネイルの表示に対する割合', table([{ t: '動画', k: 'title' }, { t: '視聴', k: 'views', num: 1, f: N.format }, { t: '表示', k: 'impressions', num: 1, f: N.format }, { t: 'CTR %', k: 'ctr', num: 1, f: (v) => Number(v).toFixed(2) }], yt.videos))
+      ...(yp ? [
+        card('シリーズ別の再生数(累計)', `チャンネルの公開ページから(${yp.asof})。登録者 ${yp.subs}人・動画 ${yp.channel_videos}本`, table([{ t: 'シリーズ', k: 'series' }, { t: '本数', k: 'videos', num: 1 }, { t: '再生', k: 'views', num: 1, bar: 1, f: N.format }, { t: '1本あたり', k: 'avg', num: 1, f: F1.format }], yps)),
+        card('動画別の再生数(累計)', `公開ページの表示(${yp.asof})。再生の多い順`, table([{ t: '動画', k: 'title', sub: (v, r) => r.series }, { t: '再生', k: 'views', num: 1, bar: 1, f: N.format }], [...yp.videos].sort((a, b) => b.views - a.views)))
+      ] : []),
+      card('シリーズ別(Studio)', `YouTube Studio の CSV から(${yt.asof})。視聴回数のあった動画のみ`, table([{ t: 'シリーズ', k: 'series' }, { t: '本数', k: 'videos', num: 1 }, { t: '視聴', k: 'views', num: 1, bar: 1, f: N.format }, { t: '1本あたり', k: 'avg', num: 1, f: F1.format }, { t: '時間', k: 'hours', num: 1, f: F1.format }], ys)),
+      card('動画別(Studio)', `${yt.asof} 時点。クリック率はサムネイルの表示に対する割合`, table([{ t: '動画', k: 'title' }, { t: '視聴', k: 'views', num: 1, f: N.format }, { t: '表示', k: 'impressions', num: 1, f: N.format }, { t: 'CTR %', k: 'ctr', num: 1, f: (v) => Number(v).toFixed(2) }], yt.videos))
     );
 
     document.getElementById('dev-grid').append(
