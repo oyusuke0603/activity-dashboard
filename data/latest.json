@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-11T10:08+09:00",
+  "updated": "2026-12-11T13:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-11 10:08",
+    "at": "2026-12-11 13:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-11 10:08",
+    "at": "2026-12-11 13:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-11 10:08",
+    "at": "2026-12-11 13:08",
     "status": "ok"
    }
   }
@@ -241,7 +241,7 @@
     "likes": 0
    }
   ],
-  "asof": "2026-12-11 10:08"
+  "asof": "2026-12-11 13:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -797,13 +797,6 @@
  "github": {
   "repos": [
    {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
-    "pushed": "2026-12-11"
-   },
-   {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
@@ -815,6 +808,13 @@
     "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
+    "pushed": "2026-12-11"
+   },
+   {
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
     "pushed": "2026-12-11"
    },
    {
@@ -924,11 +924,11 @@
    },
    {
     "date": "2026-12-08",
-    "count": 61
+    "count": 5
    },
    {
     "date": "2026-12-09",
-    "count": 485
+    "count": 427
    },
    {
     "date": "2026-12-10",
@@ -936,69 +936,69 @@
    },
    {
     "date": "2026-12-11",
-    "count": 197
+    "count": 312
    }
   ],
   "recent": [
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "note無料記事を投稿済みへ移動: 2026-12-10_09.md"
+    "text": "move 2026-10-29_08.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "note無料記事を投稿済みへ移動: 2026-12-10_09.md"
+    "text": "move 2026-10-29_08.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_05.md"
+    "text": "x post 2026-10-29_08.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_05.md"
+    "text": "move 2026-10-29_07.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-26_05.md"
+    "text": "move 2026-10-29_07.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_04.md"
+    "text": "x post 2026-10-29_07.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_04.md"
+    "text": "move 2026-10-29_06.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-26_04.md"
+    "text": "move 2026-10-29_06.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_03.md"
+    "text": "x post 2026-10-29_06.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_03.md"
+    "text": "move 2026-10-29_04.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-26_03.md"
+    "text": "move 2026-10-29_04.md"
    },
    {
     "date": "2026-12-11",
     "source": "threads-auto-post",
-    "text": "move 2026-10-26_02.md"
+    "text": "x post 2026-10-29_04.md"
    }
   ]
  },
