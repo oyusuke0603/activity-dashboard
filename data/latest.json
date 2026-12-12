@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-11T16:08+09:00",
+  "updated": "2026-12-13T07:39+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-11 16:08",
+    "at": "2026-12-13 07:39",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-11 16:08",
+    "at": "2026-12-13 07:39",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-11 16:08",
+    "at": "2026-12-13 07:39",
     "status": "ok"
    }
   }
@@ -19,16 +19,11 @@
  "instagram": {
   "profile": {
    "account": "oyusuke0603",
-   "followers": 254,
-   "following": 601,
-   "posts": 287
+   "followers": 253,
+   "following": 603,
+   "posts": 288
   },
   "daily": [
-   {
-    "date": "2026-11-11",
-    "reach": 4,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-12",
     "reach": 115,
@@ -171,7 +166,12 @@
    },
    {
     "date": "2026-12-10",
-    "reach": 5,
+    "reach": 65,
+    "new_followers": 1
+   },
+   {
+    "date": "2026-12-11",
+    "reach": 130,
     "new_followers": 0
    }
   ],
@@ -212,36 +212,44 @@
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "首席で入ってきた新人は、質問を一つもしませんでした。",
-    "views": 245,
-    "reach": 224,
+    "views": 246,
+    "reach": 225,
     "likes": 0
    },
    {
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "王都と魔王軍の合同会議は、第300回。",
-    "views": 147,
-    "reach": 138,
+    "views": 148,
+    "reach": 139,
     "likes": 1
    },
    {
     "date": "2026-11-28",
     "series": "異世界デバッガー",
     "title": "SEが、自分が転生した理由を調べました。",
-    "views": 139,
-    "reach": 125,
+    "views": 140,
+    "reach": 126,
     "likes": 2
    },
    {
     "date": "2026-11-30",
     "series": "異世界デバッガー",
     "title": "王様の噴水を止めてしまったのは、手順書どおりに作業した新人でした",
-    "views": 210,
-    "reach": 173,
+    "views": 212,
+    "reach": 175,
+    "likes": 0
+   },
+   {
+    "date": "2026-12-11",
+    "series": "異世界デバッガー",
+    "title": "祭りの前の晩、王様が「ちょっとだけ」術式を試してしまいました。",
+    "views": 131,
+    "reach": 118,
     "likes": 0
    }
   ],
-  "asof": "2026-12-11 16:08"
+  "asof": "2026-12-13 07:39"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -464,10 +472,10 @@
    }
   ],
   "public": {
-   "asof": "2026-12-11",
+   "asof": "2026-12-13",
    "subs": 4,
    "channel_videos": 74,
-   "views": 788,
+   "views": 797,
    "videos": [
     {
      "series": "異世界デバッガー",
@@ -478,7 +486,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第13話 王様の「ちょっとだけ」で王都が真っ暗に",
-     "views": 0,
+     "views": 7,
      "id": "yoz12bbcO0w"
     },
     {
@@ -592,7 +600,7 @@
     {
      "series": "闘病記",
      "title": "第1回 8歳で脳腫瘍、13時間半の大手術",
-     "views": 71,
+     "views": 73,
      "id": "WVtOaPR7dQI"
     },
     {
@@ -784,7 +792,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "0/52本取得。登録者 登録者数が見つからない / 11yV_0t94rk 429 www.youtube.com / yoz12bbcO0w 429 www.youtube.com / 9VBdutL5gJc 429 www.youtube.com / nHeOqGYpU70 429 www.youtube.com / OM_0UPi-tFU 429 www.youtube.com / v5OR3UYpbuA 429 www.youtube.com / 108kE3pnFVA 429 www.youtube.com"
+   "error": "52/52本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -990,33 +998,33 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-10 14:11 ",
+  "asof": "2026-12-12 16:10 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 164,
-    "avg_views": 903.5,
-    "avg_likes": 4.22,
-    "avg_replies": 0.2
+    "posts": 166,
+    "avg_views": 900.1,
+    "avg_likes": 4.17,
+    "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 195,
-    "avg_views": 649.7,
-    "avg_likes": 4.26,
+    "posts": 198,
+    "avg_views": 646.6,
+    "avg_likes": 4.22,
     "avg_replies": 0.95
    },
    {
     "type": "その他",
-    "posts": 483,
-    "avg_views": 327.9,
-    "avg_likes": 0.76,
+    "posts": 493,
+    "avg_views": 332,
+    "avg_likes": 0.77,
     "avg_replies": 0.32
    },
    {
     "type": "note誘導",
-    "posts": 806,
-    "avg_views": 37,
+    "posts": 807,
+    "avg_views": 36.9,
     "avg_likes": 0.13,
     "avg_replies": 0
    }
@@ -1126,36 +1134,57 @@
  "github": {
   "repos": [
    {
-    "repo": "links",
-    "description": "小川祐介 リンク集",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-11"
-   },
-   {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
-    "pushed": "2026-12-11"
-   },
-   {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-11"
+    "pushed": "2026-12-13"
+   },
+   {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-12"
    },
    {
     "repo": "animal-chat",
     "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
+    "pushed": "2026-12-12"
+   },
+   {
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
+    "pushed": "2026-12-12"
+   },
+   {
+    "repo": "links",
+    "description": "小川祐介 リンク集",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-12"
+   },
+   {
+    "repo": "bm-pm06j4vwds",
+    "description": "bookmarks",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-12"
+   },
+   {
+    "repo": "github-info",
+    "description": "GitHub情報",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-11"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
+    "repo": "claude-usage-reset",
+    "description": "Claude利用制限リセット確認",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-11"
@@ -1166,13 +1195,6 @@
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-10"
-   },
-   {
-    "repo": "bm-pm06j4vwds",
-    "description": "bookmarks",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-09"
    },
    {
     "repo": "banner-logo-samples",
@@ -1212,14 +1234,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-11-28",
-    "count": 25
-   },
-   {
-    "date": "2026-11-29",
-    "count": 24
-   },
-   {
     "date": "2026-11-30",
     "count": 10
    },
@@ -1257,7 +1271,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 419
+    "count": 383
    },
    {
     "date": "2026-12-10",
@@ -1265,69 +1279,77 @@
    },
    {
     "date": "2026-12-11",
-    "count": 325
+    "count": 358
+   },
+   {
+    "date": "2026-12-12",
+    "count": 35
+   },
+   {
+    "date": "2026-12-13",
+    "count": 3
    }
   ],
   "recent": [
    {
-    "date": "2026-12-11",
-    "source": "links",
-    "text": "Add I-15 (posted)"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "links",
-    "text": "Add reel i15 (isekai debugger ep13)"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "linkedin-auto-post",
-    "text": "Add isekai debugger ep13"
-   },
-   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "threads-auto-post",
-    "text": "Add isekai debugger ep13"
+    "text": "add paid draft 2026-12-12_04"
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "threads-auto-post",
-    "text": "extend"
+    "text": "add paid draft 2026-12-12_03"
    },
    {
-    "date": "2026-12-11",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-11_06"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "threads-auto-post",
-    "text": "add diary eye checkup"
-   },
-   {
-    "date": "2026-12-11",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-11_01"
-   },
-   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "activity-dashboard",
-    "text": "auto: update dashboard data"
+    "text": "Update TikTok (12/4-12/10, profile 12/12)"
    },
    {
-    "date": "2026-12-11",
-    "source": "threads-auto-post",
-    "text": "move 2026-10-29_08.md"
+    "date": "2026-12-12",
+    "source": "links",
+    "text": "Add I-16 (posted)"
    },
    {
-    "date": "2026-12-11",
-    "source": "threads-auto-post",
-    "text": "move 2026-10-29_08.md"
+    "date": "2026-12-12",
+    "source": "links",
+    "text": "Add reel i16 (isekai debugger ep14)"
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
+    "source": "linkedin-auto-post",
+    "text": "Add isekai debugger ep14"
+   },
+   {
+    "date": "2026-12-12",
     "source": "threads-auto-post",
-    "text": "x post 2026-10-29_08.md"
+    "text": "Add isekai debugger ep14"
+   },
+   {
+    "date": "2026-12-12",
+    "source": "threads-auto-post",
+    "text": "note公開済み: 2026-12-11_04.md を投稿前から削除"
+   },
+   {
+    "date": "2026-12-12",
+    "source": "threads-auto-post",
+    "text": "note公開済み: 2026-12-11_04.md を投稿済みへ移動"
+   },
+   {
+    "date": "2026-12-12",
+    "source": "bm-pm06j4vwds",
+    "text": "add edit mode with drag and drop"
+   },
+   {
+    "date": "2026-12-12",
+    "source": "threads-auto-post",
+    "text": "move 2026-12-11_05.md to posted"
+   },
+   {
+    "date": "2026-12-12",
+    "source": "threads-auto-post",
+    "text": "move 2026-12-11_05.md to posted"
    }
   ]
  },
@@ -1397,7 +1419,8 @@
    "likes": 235,
    "asof": "2026-12-12",
    "account": "useraulri2k8vi",
-   "status": "ok"
+   "status": "error",
+   "error": "数字が見つからない(TikTok に止められた可能性)"
   }
  },
  "threads_account": {
@@ -1509,5 +1532,89 @@
    }
   ],
   "peak": "木・水・月の21〜24時(各7.1〜7.2万人)"
+ },
+ "threads_auto": {
+  "asof": "2026-12-12 16:10",
+  "period": "11/12〜12/11(30日)",
+  "summary": [
+   {
+    "k": "閲覧数",
+    "v": 173893,
+    "c": "-7%"
+   },
+   {
+    "k": "いいね",
+    "v": 398,
+    "c": "-51%"
+   },
+   {
+    "k": "返信",
+    "v": 108,
+    "c": "+89%"
+   },
+   {
+    "k": "再投稿",
+    "v": 11,
+    "c": "0%"
+   },
+   {
+    "k": "引用",
+    "v": 2,
+    "c": "-33%"
+   },
+   {
+    "k": "フォロワー数",
+    "v": 189,
+    "c": "—"
+   }
+  ],
+  "age": [
+   {
+    "age": "18-24",
+    "pct": 5.18
+   },
+   {
+    "age": "25-34",
+    "pct": 19.17
+   },
+   {
+    "age": "35-44",
+    "pct": 23.32
+   },
+   {
+    "age": "45-54",
+    "pct": 27.46
+   },
+   {
+    "age": "55-64",
+    "pct": 20.21
+   },
+   {
+    "age": "65+",
+    "pct": 4.66
+   }
+  ],
+  "cities": [
+   {
+    "city": "Nagoya-shi, Aichi Prefecture",
+    "pct": 17.21
+   },
+   {
+    "city": "Osaka, Osaka Prefecture",
+    "pct": 6.56
+   },
+   {
+    "city": "Yokohama, Kanagawa Prefecture",
+    "pct": 5.74
+   },
+   {
+    "city": "Kawasaki-shi, Kanagawa Prefecture",
+    "pct": 4.1
+   },
+   {
+    "city": "Fukuoka-shi, Fukuoka Prefecture",
+    "pct": 3.28
+   }
+  ]
  }
 }
