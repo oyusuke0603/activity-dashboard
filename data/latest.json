@@ -467,8 +467,14 @@
    "asof": "2026-12-11",
    "subs": 4,
    "channel_videos": 74,
-   "views": 787,
+   "views": 788,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第14話 魔王の「3日でできるか？」に「わしなら3日じゃ」と答えた結果、数えたら",
+     "views": 1,
+     "id": "11yV_0t94rk"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第13話 王様の「ちょっとだけ」で王都が真っ暗に",
@@ -776,7 +782,9 @@
      "id": "aHjfHLIrCzM"
     }
    ],
-   "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA"
+   "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
+   "status": "error",
+   "error": "0/52本取得。登録者 登録者数が見つからない / 11yV_0t94rk 429 www.youtube.com / yoz12bbcO0w 429 www.youtube.com / 9VBdutL5gJc 429 www.youtube.com / nHeOqGYpU70 429 www.youtube.com / OM_0UPi-tFU 429 www.youtube.com / v5OR3UYpbuA 429 www.youtube.com / 108kE3pnFVA 429 www.youtube.com"
   }
  },
  "note": {
@@ -1385,10 +1393,11 @@
   ],
   "profile": {
    "followers": 761,
-   "following": 853,
+   "following": 856,
    "likes": 235,
    "asof": "2026-12-12",
-   "account": "useraulri2k8vi"
+   "account": "useraulri2k8vi",
+   "status": "ok"
   }
  },
  "threads_account": {
