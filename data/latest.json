@@ -1353,18 +1353,10 @@
   ]
  },
  "tiktok": {
-  "asof": "2026-12-12",
+  "asof": "2026-12-13",
   "daily": [
    {
-    "date": "2026-12-04",
-    "views": 13,
-    "profile_views": 1,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "views": 24,
     "profile_views": 1,
     "likes": 0,
@@ -1372,7 +1364,7 @@
     "shares": 0
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "views": 16,
     "profile_views": 0,
     "likes": 0,
@@ -1380,7 +1372,7 @@
     "shares": 0
    },
    {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "views": 24,
     "profile_views": 0,
     "likes": 0,
@@ -1388,16 +1380,8 @@
     "shares": 0
    },
    {
-    "date": "2026-12-08",
-    "views": 18,
-    "profile_views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
     "date": "2026-12-09",
-    "views": 14,
+    "views": 18,
     "profile_views": 0,
     "likes": 0,
     "comments": 0,
@@ -1405,9 +1389,25 @@
    },
    {
     "date": "2026-12-10",
+    "views": 14,
+    "profile_views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-11",
     "views": 18,
     "profile_views": 1,
     "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "date": "2026-12-12",
+    "views": 196,
+    "profile_views": 1,
+    "likes": 1,
     "comments": 0,
     "shares": 0
    }
@@ -1416,7 +1416,7 @@
    "followers": 761,
    "following": 856,
    "likes": 235,
-   "asof": "2026-12-12",
+   "asof": "2026-12-13",
    "account": "useraulri2k8vi",
    "status": "error",
    "error": "数字が見つからない(TikTok に止められた可能性)"
