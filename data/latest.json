@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-13T10:08+09:00",
+  "updated": "2026-12-13T17:14+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-13 10:08",
+    "at": "2026-12-13 17:14",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-13 10:08",
+    "at": "2026-12-13 17:14",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-13 10:08",
+    "at": "2026-12-13 17:14",
     "status": "ok"
    }
   }
@@ -20,15 +20,10 @@
   "profile": {
    "account": "oyusuke0603",
    "followers": 253,
-   "following": 603,
+   "following": 605,
    "posts": 288
   },
   "daily": [
-   {
-    "date": "2026-11-12",
-    "reach": 115,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-13",
     "reach": 5,
@@ -173,6 +168,11 @@
     "date": "2026-12-11",
     "reach": 130,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-12",
+    "reach": 71,
+    "new_followers": 0
    }
   ],
   "reels": [
@@ -236,20 +236,20 @@
     "date": "2026-12-11",
     "series": "異世界デバッガー",
     "title": "祭りの前の晩、王様が「ちょっとだけ」術式を試してしまいました。",
-    "views": 131,
-    "reach": 118,
+    "views": 132,
+    "reach": 119,
     "likes": 0
    },
    {
     "date": "2026-12-12",
     "series": "異世界デバッガー",
     "title": "魔王の「新しい城の結界、3日でできるか？」に、城も見ずに即答した",
-    "views": 141,
-    "reach": 117,
+    "views": 165,
+    "reach": 142,
     "likes": 0
    }
   ],
-  "asof": "2026-12-13 10:08"
+  "asof": "2026-12-13 17:14"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -997,32 +997,32 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-12 16:10 ",
+  "asof": "2026-12-13 14:41 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 166,
-    "avg_views": 900.1,
-    "avg_likes": 4.17,
+    "posts": 167,
+    "avg_views": 899.6,
+    "avg_likes": 4.15,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 198,
-    "avg_views": 646.6,
-    "avg_likes": 4.22,
-    "avg_replies": 0.95
+    "posts": 200,
+    "avg_views": 643.4,
+    "avg_likes": 4.19,
+    "avg_replies": 0.94
    },
    {
     "type": "その他",
-    "posts": 493,
-    "avg_views": 332,
+    "posts": 497,
+    "avg_views": 331.4,
     "avg_likes": 0.77,
     "avg_replies": 0.32
    },
    {
     "type": "note誘導",
-    "posts": 807,
+    "posts": 808,
     "avg_views": 36.9,
     "avg_likes": 0.13,
     "avg_replies": 0
@@ -1140,25 +1140,39 @@
     "pushed": "2026-12-13"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-13"
    },
    {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "repo": "gemini-usage",
+    "description": "Gemini使用量・ノートブック残量",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-12"
+    "pushed": "2026-12-13"
+   },
+   {
+    "repo": "claude-usage-reset",
+    "description": "Claude利用制限リセット確認",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-13"
    },
    {
     "repo": "linkedin-auto-post",
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-12"
+    "pushed": "2026-12-13"
+   },
+   {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-13"
    },
    {
     "repo": "links",
@@ -1177,13 +1191,6 @@
    {
     "repo": "github-info",
     "description": "GitHub情報",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-11"
-   },
-   {
-    "repo": "claude-usage-reset",
-    "description": "Claude利用制限リセット確認",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-11"
@@ -1270,7 +1277,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 377
+    "count": 371
    },
    {
     "date": "2026-12-10",
@@ -1286,69 +1293,69 @@
    },
    {
     "date": "2026-12-13",
-    "count": 10
+    "count": 36
    }
   ],
   "recent": [
    {
     "date": "2026-12-13",
-    "source": "threads-auto-post",
-    "text": "remove 2026-12-12_05.md from 投稿前"
+    "source": "gemini-usage",
+    "text": "2em for open link, numbers, save button"
    },
    {
     "date": "2026-12-13",
-    "source": "threads-auto-post",
-    "text": "move 2026-12-12_05.md to 投稿済み"
+    "source": "gemini-usage",
+    "text": "h1 3em, h2 2em"
    },
    {
     "date": "2026-12-13",
-    "source": "threads-auto-post",
-    "text": "note free: remove 2026-12-12_06 from pre-post"
+    "source": "gemini-usage",
+    "text": "Larger titles again"
    },
    {
     "date": "2026-12-13",
-    "source": "threads-auto-post",
-    "text": "note free: move 2026-12-12_06 to posted"
+    "source": "gemini-usage",
+    "text": "Larger titles"
    },
    {
     "date": "2026-12-13",
-    "source": "activity-dashboard",
-    "text": "auto: update dashboard data"
+    "source": "claude-usage-reset",
+    "text": "Larger, Japanese labels"
    },
    {
-    "date": "2026-12-12",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-12_04"
+    "date": "2026-12-13",
+    "source": "claude-usage-reset",
+    "text": "VS Code style"
    },
    {
-    "date": "2026-12-12",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-12_03"
+    "date": "2026-12-13",
+    "source": "claude-usage-reset",
+    "text": "Auto-load usage.json"
    },
    {
-    "date": "2026-12-12",
-    "source": "activity-dashboard",
-    "text": "Update TikTok (12/4-12/10, profile 12/12)"
+    "date": "2026-12-13",
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
-    "date": "2026-12-12",
-    "source": "links",
-    "text": "Add I-16 (posted)"
+    "date": "2026-12-13",
+    "source": "claude-usage-reset",
+    "text": "Fit design to one page"
    },
    {
-    "date": "2026-12-12",
-    "source": "links",
-    "text": "Add reel i16 (isekai debugger ep14)"
+    "date": "2026-12-13",
+    "source": "gemini-usage",
+    "text": "Fit to viewport without scrolling"
    },
    {
-    "date": "2026-12-12",
-    "source": "linkedin-auto-post",
-    "text": "Add isekai debugger ep14"
+    "date": "2026-12-13",
+    "source": "gemini-usage",
+    "text": "Compact layout to fit one screen"
    },
    {
-    "date": "2026-12-12",
-    "source": "threads-auto-post",
-    "text": "Add isekai debugger ep14"
+    "date": "2026-12-13",
+    "source": "gemini-usage",
+    "text": "Move save date next to save button"
    }
   ]
  },
@@ -1533,28 +1540,28 @@
   "peak": "木・水・月の21〜24時(各7.1〜7.2万人)"
  },
  "threads_auto": {
-  "asof": "2026-12-12 16:10",
-  "period": "11/12〜12/11(30日)",
+  "asof": "2026-12-13 14:41",
+  "period": "11/13〜12/12(30日)",
   "summary": [
    {
     "k": "閲覧数",
-    "v": 173893,
-    "c": "-7%"
+    "v": 178220,
+    "c": "-4%"
    },
    {
     "k": "いいね",
-    "v": 398,
-    "c": "-51%"
+    "v": 401,
+    "c": "-49%"
    },
    {
     "k": "返信",
-    "v": 108,
-    "c": "+89%"
+    "v": 107,
+    "c": "+84%"
    },
    {
     "k": "再投稿",
     "v": 11,
-    "c": "0%"
+    "c": "+10%"
    },
    {
     "k": "引用",
@@ -1570,49 +1577,49 @@
   "age": [
    {
     "age": "18-24",
-    "pct": 5.18
+    "pct": 5.13
    },
    {
     "age": "25-34",
-    "pct": 19.17
+    "pct": 18.97
    },
    {
     "age": "35-44",
-    "pct": 23.32
+    "pct": 23.59
    },
    {
     "age": "45-54",
-    "pct": 27.46
+    "pct": 27.69
    },
    {
     "age": "55-64",
-    "pct": 20.21
+    "pct": 20
    },
    {
     "age": "65+",
-    "pct": 4.66
+    "pct": 4.62
    }
   ],
   "cities": [
    {
     "city": "Nagoya-shi, Aichi Prefecture",
-    "pct": 17.21
+    "pct": 16.13
    },
    {
     "city": "Osaka, Osaka Prefecture",
-    "pct": 6.56
+    "pct": 6.45
    },
    {
     "city": "Yokohama, Kanagawa Prefecture",
-    "pct": 5.74
+    "pct": 5.65
    },
    {
     "city": "Kawasaki-shi, Kanagawa Prefecture",
-    "pct": 4.1
+    "pct": 4.03
    },
    {
-    "city": "Fukuoka-shi, Fukuoka Prefecture",
-    "pct": 3.28
+    "city": "Sapporo-shi, Hokkaido",
+    "pct": 4.03
    }
   ]
  }
