@@ -1420,13 +1420,12 @@
    }
   ],
   "profile": {
-   "followers": 761,
+   "followers": 765,
    "following": 856,
-   "likes": 235,
+   "likes": 236,
    "asof": "2026-12-13",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
