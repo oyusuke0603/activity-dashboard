@@ -1,19 +1,18 @@
 {
  "meta": {
-  "updated": "2026-12-14T13:43+09:00",
+  "updated": "2026-12-14T16:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-14 13:43",
+    "at": "2026-12-14 16:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-14 13:43",
+    "at": "2026-12-14 16:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-13 17:14",
-    "status": "error",
-    "error": "Windsor 400"
+    "at": "2026-12-14 16:08",
+    "status": "ok"
    }
   }
  },
@@ -25,11 +24,6 @@
    "posts": 288
   },
   "daily": [
-   {
-    "date": "2026-11-13",
-    "reach": 5,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-14",
     "reach": 5,
@@ -174,6 +168,11 @@
     "date": "2026-12-12",
     "reach": 71,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-13",
+    "reach": 6,
+    "new_followers": 0
    }
   ],
   "reels": [
@@ -197,8 +196,8 @@
     "date": "2026-11-17",
     "series": "闘病記",
     "title": "片目でも、SEです。",
-    "views": 86,
-    "reach": 46,
+    "views": 88,
+    "reach": 47,
     "likes": 1
    },
    {
@@ -245,12 +244,12 @@
     "date": "2026-12-12",
     "series": "異世界デバッガー",
     "title": "魔王の「新しい城の結界、3日でできるか？」に、城も見ずに即答した",
-    "views": 165,
-    "reach": 142,
+    "views": 171,
+    "reach": 145,
     "likes": 0
    }
   ],
-  "asof": "2026-12-13 17:14"
+  "asof": "2026-12-14 16:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -476,8 +475,26 @@
    "asof": "2026-12-14",
    "subs": 5,
    "channel_videos": 1,
-   "views": 799,
+   "views": 827,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第15話 王様が合言葉を柱に貼ったら、字を覚えたての子ドラゴンが金庫を開けた",
+     "views": 0,
+     "id": "hO8ysRK9mOM"
+    },
+    {
+     "series": "異世界デバッガー",
+     "title": "第1話 無限ループするスライム",
+     "views": 17,
+     "id": "HlG5p55XcLU"
+    },
+    {
+     "series": "異世界デバッガー",
+     "title": "第1話 その呪文、順番が逆です",
+     "views": 11,
+     "id": "05xj2sMD5Xo"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第14話 魔王の「3日でできるか？」に「わしなら3日じゃ」と答えた結果、数えたら",
@@ -793,7 +810,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "52/52本取得。登録者 登録者数が見つからない"
+   "error": "55/55本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1011,28 +1028,28 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-13 14:41 ",
+  "asof": "2026-12-14 14:15 ",
   "types": [
    {
     "type": "ちいかわ",
     "posts": 167,
-    "avg_views": 899.6,
+    "avg_views": 880.7,
     "avg_likes": 4.15,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 200,
-    "avg_views": 643.4,
-    "avg_likes": 4.19,
+    "posts": 202,
+    "avg_views": 620.5,
+    "avg_likes": 4.15,
     "avg_replies": 0.94
    },
    {
     "type": "その他",
-    "posts": 497,
-    "avg_views": 331.4,
+    "posts": 503,
+    "avg_views": 308.6,
     "avg_likes": 0.77,
-    "avg_replies": 0.32
+    "avg_replies": 0.33
    },
    {
     "type": "note誘導",
@@ -1154,6 +1171,27 @@
     "pushed": "2026-12-14"
    },
    {
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
+    "pushed": "2026-12-14"
+   },
+   {
+    "repo": "note-draft-status",
+    "description": "note下書き状況",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-14"
+   },
+   {
+    "repo": "links",
+    "description": "小川祐介 リンク集",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-14"
+   },
+   {
     "repo": "activity-dashboard",
     "description": "活動ダッシュボード",
     "visibility": "公開",
@@ -1165,13 +1203,6 @@
     "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-14"
-   },
-   {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
     "pushed": "2026-12-14"
    },
    {
@@ -1187,13 +1218,6 @@
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-13"
-   },
-   {
-    "repo": "links",
-    "description": "小川祐介 リンク集",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-12"
    },
    {
     "repo": "bm-pm06j4vwds",
@@ -1287,7 +1311,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 348
+    "count": 328
    },
    {
     "date": "2026-12-10",
@@ -1307,69 +1331,69 @@
    },
    {
     "date": "2026-12-14",
-    "count": 12
+    "count": 40
    }
   ],
   "recent": [
    {
     "date": "2026-12-14",
-    "source": "activity-dashboard",
-    "text": "Update note stats (28 days)"
-   },
-   {
-    "date": "2026-12-13",
     "source": "threads-auto-post",
-    "text": "add 2026-12-13_07 paid draft"
+    "text": "queue: add n9dd20b22319a"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "queue: add 2026-12-13_06 note"
+    "text": "add X post for 2026-12-14_05"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "add X post for 2026-12-13_06"
+    "text": "remove 2026-12-14_05 from drafts"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "remove 2026-12-13_06 from pre"
+    "text": "move 2026-12-14_05 to posted"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "move 2026-12-13_06 to posted"
+    "text": "add paid draft 2026-12-14_05"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-13_06"
+    "text": "queue: add n2f374688178b"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "Add paid note draft 2026-12-13_05"
+    "text": "add X post for 2026-12-14_04"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "note: remove 2026-12-12_04 from pre-post"
+    "text": "move 2026-12-14_04 to posted (remove)"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "note: move 2026-12-12_04 to posted"
+    "text": "move 2026-12-14_04 to posted"
    },
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-13_04"
+    "text": "add paid draft 2026-12-14_04"
    },
    {
-    "date": "2026-12-13",
-    "source": "activity-dashboard",
-    "text": "auto: update dashboard data"
+    "date": "2026-12-14",
+    "source": "note-draft-status",
+    "text": "add data/status.json"
+   },
+   {
+    "date": "2026-12-14",
+    "source": "note-draft-status",
+    "text": "add index.html"
    }
   ]
  },
