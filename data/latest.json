@@ -475,7 +475,7 @@
    "asof": "2026-12-14",
    "subs": 5,
    "channel_videos": 1,
-   "views": 827,
+   "views": 845,
    "videos": [
     {
      "series": "異世界デバッガー",
@@ -486,13 +486,13 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 無限ループするスライム",
-     "views": 17,
+     "views": 28,
      "id": "HlG5p55XcLU"
     },
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 11,
+     "views": 18,
      "id": "05xj2sMD5Xo"
     },
     {
@@ -809,8 +809,7 @@
     }
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
-   "status": "error",
-   "error": "55/55本取得。登録者 登録者数が見つからない"
+   "status": "ok"
   }
  },
  "note": {
@@ -1458,13 +1457,12 @@
    }
   ],
   "profile": {
-   "followers": 765,
-   "following": 856,
+   "followers": 767,
+   "following": 861,
    "likes": 236,
-   "asof": "2026-12-13",
+   "asof": "2026-12-14",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
