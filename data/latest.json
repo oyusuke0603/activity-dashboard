@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-14T16:08+09:00",
+  "updated": "2026-12-15T13:32+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-14 16:08",
+    "at": "2026-12-15 13:32",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-14 16:08",
+    "at": "2026-12-15 13:32",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-14 16:08",
+    "at": "2026-12-15 13:32",
     "status": "ok"
    }
   }
@@ -19,16 +19,11 @@
  "instagram": {
   "profile": {
    "account": "oyusuke0603",
-   "followers": 254,
+   "followers": 255,
    "following": 607,
    "posts": 288
   },
   "daily": [
-   {
-    "date": "2026-11-14",
-    "reach": 5,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-15",
     "reach": 97,
@@ -171,7 +166,12 @@
    },
    {
     "date": "2026-12-13",
-    "reach": 6,
+    "reach": 7,
+    "new_followers": 1
+   },
+   {
+    "date": "2026-12-14",
+    "reach": 4,
     "new_followers": 0
    }
   ],
@@ -236,20 +236,20 @@
     "date": "2026-12-11",
     "series": "異世界デバッガー",
     "title": "祭りの前の晩、王様が「ちょっとだけ」術式を試してしまいました。",
-    "views": 132,
-    "reach": 119,
+    "views": 135,
+    "reach": 120,
     "likes": 0
    },
    {
     "date": "2026-12-12",
     "series": "異世界デバッガー",
     "title": "魔王の「新しい城の結界、3日でできるか？」に、城も見ずに即答した",
-    "views": 171,
-    "reach": 145,
+    "views": 173,
+    "reach": 146,
     "likes": 0
    }
   ],
-  "asof": "2026-12-14 16:08"
+  "asof": "2026-12-15 13:32"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -472,27 +472,27 @@
    }
   ],
   "public": {
-   "asof": "2026-12-14",
+   "asof": "2026-12-15",
    "subs": 5,
    "channel_videos": 1,
-   "views": 845,
+   "views": 951,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第15話 王様が合言葉を柱に貼ったら、字を覚えたての子ドラゴンが金庫を開けた",
-     "views": 0,
+     "views": 1,
      "id": "hO8ysRK9mOM"
     },
     {
      "series": "異世界デバッガー",
      "title": "第1話 無限ループするスライム",
-     "views": 28,
+     "views": 84,
      "id": "HlG5p55XcLU"
     },
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 18,
+     "views": 65,
      "id": "05xj2sMD5Xo"
     },
     {
@@ -552,7 +552,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第5話 新魔法をぶっつけ本番で使う",
-     "views": 10,
+     "views": 11,
      "id": "ol9Kocpb9Yg"
     },
     {
@@ -618,7 +618,7 @@
     {
      "series": "闘病記",
      "title": "第1回 8歳で脳腫瘍、13時間半の大手術",
-     "views": 73,
+     "views": 74,
      "id": "WVtOaPR7dQI"
     },
     {
@@ -1163,17 +1163,38 @@
  "github": {
   "repos": [
    {
-    "repo": "threads-auto-post",
-    "description": "Threads自動投稿",
-    "visibility": "非公開",
-    "language": "PowerShell",
-    "pushed": "2026-12-14"
+    "repo": "claude-usage-reset",
+    "description": "Claude利用制限リセット確認",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-15"
    },
    {
     "repo": "linkedin-auto-post",
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
+    "pushed": "2026-12-15"
+   },
+   {
+    "repo": "threads-auto-post",
+    "description": "Threads自動投稿",
+    "visibility": "非公開",
+    "language": "PowerShell",
+    "pushed": "2026-12-15"
+   },
+   {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-14"
+   },
+   {
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-14"
    },
    {
@@ -1191,29 +1212,8 @@
     "pushed": "2026-12-14"
    },
    {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-14"
-   },
-   {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-14"
-   },
-   {
     "repo": "gemini-usage",
     "description": "Gemini使用量・ノートブック残量",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-13"
-   },
-   {
-    "repo": "claude-usage-reset",
-    "description": "Claude利用制限リセット確認",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-13"
@@ -1277,10 +1277,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-12-01",
-    "count": 9
-   },
-   {
     "date": "2026-12-02",
     "count": 2
    },
@@ -1310,7 +1306,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 328
+    "count": 314
    },
    {
     "date": "2026-12-10",
@@ -1330,69 +1326,73 @@
    },
    {
     "date": "2026-12-14",
-    "count": 40
+    "count": 64
+   },
+   {
+    "date": "2026-12-15",
+    "count": 9
    }
   ],
   "recent": [
    {
-    "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "queue: add n9dd20b22319a"
+    "date": "2026-12-15",
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "add X post for 2026-12-14_05"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "remove 2026-12-14_05 from drafts"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "move 2026-12-14_05 to posted"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-14_05"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "queue: add n2f374688178b"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "add X post for 2026-12-14_04"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "move 2026-12-14_04 to posted (remove)"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "move 2026-12-14_04 to posted"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "threads-auto-post",
-    "text": "add paid draft 2026-12-14_04"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "note-draft-status",
-    "text": "add data/status.json"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-14",
-    "source": "note-draft-status",
-    "text": "add index.html"
+    "source": "claude-usage-reset",
+    "text": "usage"
    }
   ]
  },
@@ -1462,7 +1462,8 @@
    "likes": 236,
    "asof": "2026-12-14",
    "account": "useraulri2k8vi",
-   "status": "ok"
+   "status": "error",
+   "error": "数字が見つからない(TikTok に止められた可能性)"
   }
  },
  "threads_account": {
