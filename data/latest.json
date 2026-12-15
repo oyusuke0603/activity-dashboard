@@ -475,8 +475,14 @@
    "asof": "2026-12-15",
    "subs": 5,
    "channel_videos": 1,
-   "views": 951,
+   "views": 978,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第1話 本番中に結界をデバッグ",
+     "views": 27,
+     "id": "F3Oq8-Hk-pc"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第15話 王様が合言葉を柱に貼ったら、字を覚えたての子ドラゴンが金庫を開けた",
@@ -809,7 +815,8 @@
     }
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
-   "status": "ok"
+   "status": "error",
+   "error": "0/56本取得。F3Oq8-Hk-pc 429 www.youtube.com / hO8ysRK9mOM 429 www.youtube.com / HlG5p55XcLU 429 www.youtube.com / 05xj2sMD5Xo 429 www.youtube.com / 11yV_0t94rk 429 www.youtube.com / yoz12bbcO0w 429 www.youtube.com / 9VBdutL5gJc 429 www.youtube.com / nHeOqGYpU70 429 www.youtube.com"
   }
  },
  "note": {
@@ -1457,13 +1464,12 @@
    }
   ],
   "profile": {
-   "followers": 767,
+   "followers": 780,
    "following": 861,
-   "likes": 236,
-   "asof": "2026-12-14",
+   "likes": 237,
+   "asof": "2026-12-16",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
