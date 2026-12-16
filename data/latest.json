@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-16T13:42+09:00",
+  "updated": "2026-12-17T07:49+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-16 13:42",
+    "at": "2026-12-17 07:49",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-16 13:42",
+    "at": "2026-12-17 07:49",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-16 13:42",
+    "at": "2026-12-17 07:49",
     "status": "ok"
    }
   }
@@ -19,7 +19,7 @@
  "instagram": {
   "profile": {
    "account": "oyusuke0603",
-   "followers": 255,
+   "followers": 254,
    "following": 606,
    "posts": 289
   },
@@ -171,7 +171,7 @@
    },
    {
     "date": "2026-12-15",
-    "reach": 15,
+    "reach": 18,
     "new_followers": 0
    }
   ],
@@ -236,8 +236,8 @@
     "date": "2026-12-11",
     "series": "異世界デバッガー",
     "title": "祭りの前の晩、王様が「ちょっとだけ」術式を試してしまいました。",
-    "views": 135,
-    "reach": 120,
+    "views": 136,
+    "reach": 121,
     "likes": 0
    },
    {
@@ -252,12 +252,12 @@
     "date": "2026-12-15",
     "series": "異世界デバッガー",
     "title": "字を覚えたばかりの子ドラゴンが、王宮の柱に貼られた紙を読み上げな",
-    "views": 16,
-    "reach": 12,
+    "views": 18,
+    "reach": 14,
     "likes": 1
    }
   ],
-  "asof": "2026-12-16 13:42"
+  "asof": "2026-12-17 07:49"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -480,21 +480,27 @@
    }
   ],
   "public": {
-   "asof": "2026-12-16",
+   "asof": "2026-12-17",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1014,
+   "views": 1039,
    "videos": [
     {
      "series": "異世界デバッガー",
+     "title": "第2話 前例がないのは、誰も直してこなかったから",
+     "views": 20,
+     "id": "RoAAw9YiGZ4"
+    },
+    {
+     "series": "異世界デバッガー",
      "title": "第1話 本番中に結界をデバッグ",
-     "views": 40,
+     "views": 41,
      "id": "F3Oq8-Hk-pc"
     },
     {
      "series": "異世界デバッガー",
      "title": "第15話 王様が合言葉を柱に貼ったら、字を覚えたての子ドラゴンが金庫を開けた",
-     "views": 2,
+     "views": 3,
      "id": "hO8ysRK9mOM"
     },
     {
@@ -506,7 +512,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 82,
+     "views": 83,
      "id": "05xj2sMD5Xo"
     },
     {
@@ -518,7 +524,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第13話 王様の「ちょっとだけ」で王都が真っ暗に",
-     "views": 7,
+     "views": 8,
      "id": "yoz12bbcO0w"
     },
     {
@@ -548,7 +554,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第8話 300年前の引き継ぎ資料を読み解く",
-     "views": 10,
+     "views": 11,
      "id": "108kE3pnFVA"
     },
     {
@@ -823,7 +829,8 @@
     }
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
-   "status": "ok"
+   "status": "error",
+   "error": "57/57本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1041,7 +1048,7 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-15 20:36 ",
+  "asof": "2026-12-17 07:17 ",
   "types": [
    {
     "type": "ちいかわ",
@@ -1059,10 +1066,10 @@
    },
    {
     "type": "その他",
-    "posts": 511,
-    "avg_views": 348.5,
+    "posts": 519,
+    "avg_views": 358.5,
     "avg_likes": 0.78,
-    "avg_replies": 0.34
+    "avg_replies": 0.35
    },
    {
     "type": "note誘導",
@@ -1109,6 +1116,13 @@
     "text": "映画ちいかわの新作タイトルは「人魚の島のひみつ」で、2026年夏の公開が予定され"
    },
    {
+    "views": 7252,
+    "likes": 0,
+    "posted": "2026-12-16",
+    "type": "その他",
+    "text": "サーバー500台が停止。大阪公立大学を襲ったランサムウェア攻撃、13万人分の情報"
+   },
+   {
     "views": 6684,
     "likes": 96,
     "posted": "2026-10-18",
@@ -1135,13 +1149,6 @@
     "posted": "2026-11-27",
     "type": "その他",
     "text": "うつ病で2週間に一度の通院は「重症」なのか。通院頻度の本当の意味と、薬の処方日数"
-   },
-   {
-    "views": 4940,
-    "likes": 1,
-    "posted": "2026-11-17",
-    "type": "その他",
-    "text": "設備・運営基準違反でまさかの処分。熊本のグループホーム運営法人に熊本県が下した指"
    }
   ]
  },
@@ -1177,25 +1184,32 @@
  "github": {
   "repos": [
    {
+    "repo": "claude-usage-reset",
+    "description": "Claude利用制限リセット確認",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-17"
+   },
+   {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-16"
+    "pushed": "2026-12-17"
    },
    {
     "repo": "animal-chat",
     "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-16"
+    "pushed": "2026-12-17"
    },
    {
     "repo": "linkedin-auto-post",
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-16"
+    "pushed": "2026-12-17"
    },
    {
     "repo": "activity-dashboard",
@@ -1207,13 +1221,6 @@
    {
     "repo": "note-draft-status",
     "description": "note下書き状況",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-15"
-   },
-   {
-    "repo": "claude-usage-reset",
-    "description": "Claude利用制限リセット確認",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-15"
@@ -1291,10 +1298,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-12-03",
-    "count": 7
-   },
-   {
     "date": "2026-12-04",
     "count": 10
    },
@@ -1316,7 +1319,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 275
+    "count": 253
    },
    {
     "date": "2026-12-10",
@@ -1344,67 +1347,71 @@
    },
    {
     "date": "2026-12-16",
-    "count": 13
+    "count": 67
+   },
+   {
+    "date": "2026-12-17",
+    "count": 8
    }
   ],
   "recent": [
    {
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
-    "source": "threads-auto-post",
-    "text": "note: remove 2026-12-15_01.md from pre-post"
-   },
-   {
-    "date": "2026-12-15",
-    "source": "threads-auto-post",
-    "text": "note: move 2026-12-15_01.md to posted"
-   },
-   {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-16",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-16",
     "source": "claude-usage-reset",
     "text": "usage"
    }
@@ -1476,7 +1483,8 @@
    "likes": 237,
    "asof": "2026-12-16",
    "account": "useraulri2k8vi",
-   "status": "ok"
+   "status": "error",
+   "error": "数字が見つからない(TikTok に止められた可能性)"
   }
  },
  "threads_account": {
@@ -1590,28 +1598,28 @@
   "peak": "木・水・月の21〜24時(各7.1〜7.2万人)"
  },
  "threads_auto": {
-  "asof": "2026-12-15 20:36",
-  "period": "11/15〜12/14(30日)",
+  "asof": "2026-12-17 07:17",
+  "period": "11/17〜12/16(30日)",
   "summary": [
    {
     "k": "閲覧数",
-    "v": 193712,
-    "c": "+5%"
+    "v": 207225,
+    "c": "+11%"
    },
    {
     "k": "いいね",
-    "v": 417,
-    "c": "-46%"
+    "v": 411,
+    "c": "-42%"
    },
    {
     "k": "返信",
-    "v": 108,
-    "c": "+89%"
+    "v": 101,
+    "c": "+66%"
    },
    {
     "k": "再投稿",
     "v": 11,
-    "c": "+10%"
+    "c": "+22%"
    },
    {
     "k": "引用",
@@ -1620,56 +1628,56 @@
    },
    {
     "k": "フォロワー数",
-    "v": 195,
+    "v": 198,
     "c": "—"
    }
   ],
   "age": [
    {
     "age": "18-24",
-    "pct": 5.05
+    "pct": 4.95
    },
    {
     "age": "25-34",
-    "pct": 19.19
+    "pct": 19.31
    },
    {
     "age": "35-44",
-    "pct": 23.23
+    "pct": 23.76
    },
    {
     "age": "45-54",
-    "pct": 28.28
+    "pct": 27.72
    },
    {
     "age": "55-64",
-    "pct": 19.7
+    "pct": 19.8
    },
    {
     "age": "65+",
-    "pct": 4.55
+    "pct": 4.46
    }
   ],
   "cities": [
    {
     "city": "Nagoya-shi, Aichi Prefecture",
-    "pct": 16.26
+    "pct": 17.21
    },
    {
     "city": "Osaka, Osaka Prefecture",
-    "pct": 6.5
+    "pct": 6.56
    },
    {
     "city": "Yokohama, Kanagawa Prefecture",
-    "pct": 5.69
-   },
-   {
-    "city": "Sapporo-shi, Hokkaido",
-    "pct": 4.07
+    "pct": 5.74
    },
    {
     "city": "Kawasaki-shi, Kanagawa Prefecture",
-    "pct": 4.07
+    "pct": 4.1
+   },
+   {
+    "city": "Sapporo-shi, Hokkaido",
+    "pct": 3.28
    }
   ]
  }
