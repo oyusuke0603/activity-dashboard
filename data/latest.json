@@ -483,12 +483,12 @@
    "asof": "2026-12-17",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1050,
+   "views": 1062,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 11,
+     "views": 21,
      "id": "ETUyzV39dPE"
     },
     {
@@ -524,7 +524,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第14話 魔王の「3日でできるか？」に「わしなら3日じゃ」と答えた結果、数えたら",
-     "views": 2,
+     "views": 4,
      "id": "11yV_0t94rk"
     },
     {
@@ -1484,13 +1484,12 @@
    }
   ],
   "profile": {
-   "followers": 780,
+   "followers": 787,
    "following": 861,
    "likes": 237,
-   "asof": "2026-12-16",
+   "asof": "2026-12-17",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
