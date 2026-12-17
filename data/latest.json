@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-17T07:49+09:00",
+  "updated": "2026-12-17T10:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-17 07:49",
+    "at": "2026-12-17 10:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-17 07:49",
+    "at": "2026-12-17 10:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-17 07:49",
+    "at": "2026-12-17 10:08",
     "status": "ok"
    }
   }
@@ -24,11 +24,6 @@
    "posts": 289
   },
   "daily": [
-   {
-    "date": "2026-11-16",
-    "reach": 24,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-17",
     "reach": 98,
@@ -173,6 +168,11 @@
     "date": "2026-12-15",
     "reach": 18,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-16",
+    "reach": 2,
+    "new_followers": 0
    }
   ],
   "reels": [
@@ -257,7 +257,7 @@
     "likes": 1
    }
   ],
-  "asof": "2026-12-17 07:49"
+  "asof": "2026-12-17 10:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -483,8 +483,14 @@
    "asof": "2026-12-17",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1039,
+   "views": 1050,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第2話 300年放置の結界を、10秒で再起動",
+     "views": 11,
+     "id": "ETUyzV39dPE"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第2話 前例がないのは、誰も直してこなかったから",
@@ -830,7 +836,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "57/57本取得。登録者 登録者数が見つからない"
+   "error": "58/58本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1198,6 +1204,13 @@
     "pushed": "2026-12-17"
    },
    {
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-17"
+   },
+   {
     "repo": "animal-chat",
     "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
     "visibility": "公開",
@@ -1210,13 +1223,6 @@
     "visibility": "非公開",
     "language": "PowerShell",
     "pushed": "2026-12-17"
-   },
-   {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-16"
    },
    {
     "repo": "note-draft-status",
@@ -1319,7 +1325,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 253
+    "count": 251
    },
    {
     "date": "2026-12-10",
@@ -1351,7 +1357,7 @@
    },
    {
     "date": "2026-12-17",
-    "count": 8
+    "count": 21
    }
   ],
   "recent": [
@@ -1361,57 +1367,57 @@
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-16",
-    "source": "claude-usage-reset",
-    "text": "usage"
+    "date": "2026-12-17",
+    "source": "activity-dashboard",
+    "text": "auto: update dashboard data"
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "source": "claude-usage-reset",
     "text": "usage"
    }
