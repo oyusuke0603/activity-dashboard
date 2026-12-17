@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-17T13:29+09:00",
+  "updated": "2026-12-17T16:08+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-17 13:29",
+    "at": "2026-12-17 16:08",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-17 13:29",
+    "at": "2026-12-17 16:08",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-17 13:29",
+    "at": "2026-12-17 16:08",
     "status": "ok"
    }
   }
@@ -249,7 +249,7 @@
     "likes": 1
    }
   ],
-  "asof": "2026-12-17 13:29"
+  "asof": "2026-12-17 16:08"
  },
  "youtube": {
   "asof": "2026-11-28",
@@ -475,24 +475,24 @@
    "asof": "2026-12-17",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1062,
+   "views": 1167,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第3話 納期が、1か月から明日の朝に前倒し",
-     "views": 0,
+     "views": 98,
      "id": "t_pP_zSSkaA"
     },
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 21,
+     "views": 26,
      "id": "ETUyzV39dPE"
     },
     {
      "series": "異世界デバッガー",
      "title": "第2話 前例がないのは、誰も直してこなかったから",
-     "views": 20,
+     "views": 22,
      "id": "RoAAw9YiGZ4"
     },
     {
@@ -1188,10 +1188,10 @@
  "github": {
   "repos": [
    {
-    "repo": "linkedin-auto-post",
-    "description": "LinkedIn自動投稿(note記事等)",
-    "visibility": "非公開",
-    "language": "PowerShell",
+    "repo": "claude-usage-reset",
+    "description": "Claude利用制限リセット確認",
+    "visibility": "公開",
+    "language": "HTML",
     "pushed": "2026-12-17"
    },
    {
@@ -1202,22 +1202,22 @@
     "pushed": "2026-12-17"
    },
    {
-    "repo": "claude-usage-reset",
-    "description": "Claude利用制限リセット確認",
+    "repo": "activity-dashboard",
+    "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
+    "pushed": "2026-12-17"
+   },
+   {
+    "repo": "linkedin-auto-post",
+    "description": "LinkedIn自動投稿(note記事等)",
+    "visibility": "非公開",
+    "language": "PowerShell",
     "pushed": "2026-12-17"
    },
    {
     "repo": "animal-chat",
     "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-17"
-   },
-   {
-    "repo": "activity-dashboard",
-    "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-17"
@@ -1323,7 +1323,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 248
+    "count": 246
    },
    {
     "date": "2026-12-10",
@@ -1355,7 +1355,7 @@
    },
    {
     "date": "2026-12-17",
-    "count": 32
+    "count": 48
    }
   ],
   "recent": [
@@ -1381,8 +1381,8 @@
    },
    {
     "date": "2026-12-17",
-    "source": "activity-dashboard",
-    "text": "auto: update dashboard data"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-17",
