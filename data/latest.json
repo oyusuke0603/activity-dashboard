@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-18T07:08+09:00",
+  "updated": "2026-12-18T10:13+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-18 07:08",
+    "at": "2026-12-18 10:13",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-18 07:08",
+    "at": "2026-12-18 10:13",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-18 07:08",
+    "at": "2026-12-18 10:13",
     "status": "ok"
    }
   }
@@ -24,11 +24,6 @@
    "posts": 289
   },
   "daily": [
-   {
-    "date": "2026-11-17",
-    "reach": 98,
-    "new_followers": 0
-   },
    {
     "date": "2026-11-18",
     "reach": 7,
@@ -173,25 +168,14 @@
     "date": "2026-12-16",
     "reach": 3,
     "new_followers": 0
+   },
+   {
+    "date": "2026-12-17",
+    "reach": 5,
+    "new_followers": 0
    }
   ],
   "reels": [
-   {
-    "date": "2026-11-17",
-    "series": "異世界デバッガー",
-    "title": "作った人が、辞めました。",
-    "views": 93,
-    "reach": 88,
-    "likes": 0
-   },
-   {
-    "date": "2026-11-17",
-    "series": "闘病記",
-    "title": "片目でも、SEです。",
-    "views": 88,
-    "reach": 47,
-    "likes": 1
-   },
    {
     "date": "2026-11-28",
     "series": "異世界デバッガー",
@@ -249,7 +233,7 @@
     "likes": 1
    }
   ],
-  "asof": "2026-12-18 07:08"
+  "asof": "2026-12-18 10:13"
  },
  "youtube": {
   "asof": "2026-12-15(全期間)",
@@ -651,7 +635,7 @@
    "asof": "2026-12-18",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1199,
+   "views": 1198,
    "videos": [
     {
      "series": "異世界デバッガー",
@@ -662,7 +646,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 51,
+     "views": 50,
      "id": "ETUyzV39dPE"
     },
     {
@@ -1371,17 +1355,17 @@
     "pushed": "2026-12-18"
    },
    {
-    "repo": "threads-auto-post",
-    "description": "Threads自動投稿",
-    "visibility": "非公開",
-    "language": "PowerShell",
-    "pushed": "2026-12-18"
-   },
-   {
     "repo": "activity-dashboard",
     "description": "活動ダッシュボード",
     "visibility": "公開",
     "language": "HTML",
+    "pushed": "2026-12-18"
+   },
+   {
+    "repo": "threads-auto-post",
+    "description": "Threads自動投稿",
+    "visibility": "非公開",
+    "language": "PowerShell",
     "pushed": "2026-12-18"
    },
    {
@@ -1495,7 +1479,7 @@
    },
    {
     "date": "2026-12-09",
-    "count": 38
+    "count": 32
    },
    {
     "date": "2026-12-10",
@@ -1531,7 +1515,7 @@
    },
    {
     "date": "2026-12-18",
-    "count": 109
+    "count": 136
    }
   ],
   "recent": [
@@ -1552,48 +1536,48 @@
    },
    {
     "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-07_01.md"
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "claude-usage-reset",
+    "text": "usage"
+   },
+   {
+    "date": "2026-12-18",
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-18",
     "source": "threads-auto-post",
-    "text": "move 2026-11-07_01.md"
+    "text": "ちいかわグッズの楽天アフィリエイト投稿2件を追加"
    },
    {
     "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "x post 2026-11-07_01.md"
+    "source": "claude-usage-reset",
+    "text": "usage"
    },
    {
     "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-06_24.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-06_24.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "x post 2026-11-06_24.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-06_23.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-06_23.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "x post 2026-11-06_23.md"
+    "source": "claude-usage-reset",
+    "text": "usage"
    }
   ]
  },
