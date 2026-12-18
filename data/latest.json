@@ -1,17 +1,17 @@
 {
  "meta": {
-  "updated": "2026-12-18T16:08+09:00",
+  "updated": "2026-12-19T07:09+09:00",
   "sources": {
    "github": {
-    "at": "2026-12-18 16:08",
+    "at": "2026-12-19 07:09",
     "status": "ok"
    },
    "threads": {
-    "at": "2026-12-18 16:08",
+    "at": "2026-12-19 07:09",
     "status": "ok"
    },
    "instagram": {
-    "at": "2026-12-18 16:08",
+    "at": "2026-12-19 07:09",
     "status": "ok"
    }
   }
@@ -21,7 +21,7 @@
    "account": "oyusuke0603",
    "followers": 255,
    "following": 606,
-   "posts": 289
+   "posts": 290
   },
   "daily": [
    {
@@ -171,7 +171,7 @@
    },
    {
     "date": "2026-12-17",
-    "reach": 5,
+    "reach": 10,
     "new_followers": 0
    }
   ],
@@ -220,8 +220,8 @@
     "date": "2026-12-12",
     "series": "異世界デバッガー",
     "title": "魔王の「新しい城の結界、3日でできるか？」に、城も見ずに即答した",
-    "views": 177,
-    "reach": 148,
+    "views": 178,
+    "reach": 149,
     "likes": 1
    },
    {
@@ -233,7 +233,7 @@
     "likes": 1
    }
   ],
-  "asof": "2026-12-18 16:08"
+  "asof": "2026-12-19 07:09"
  },
  "youtube": {
   "asof": "2026-12-15(全期間)",
@@ -632,11 +632,29 @@
    }
   ],
   "public": {
-   "asof": "2026-12-18",
+   "asof": "2026-12-19",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1202,
+   "views": 1254,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第3話 全部は無理。先にやらないことを決める",
+     "views": 43,
+     "id": "oiVJpHBj3Tc"
+    },
+    {
+     "series": "異世界デバッガー",
+     "title": "第4話 要望が1時間ごとに変わる呪い",
+     "views": 2,
+     "id": "lAyfmlvpbh0"
+    },
+    {
+     "series": "異世界デバッガー",
+     "title": "第16話 「僕、そんな手紙書いてないよ」偽の手紙で金貨百枚が消えた",
+     "views": 2,
+     "id": "hAsloKVr7EY"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第3話 納期が、1か月から明日の朝に前倒し",
@@ -646,7 +664,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 51,
+     "views": 56,
      "id": "ETUyzV39dPE"
     },
     {
@@ -994,7 +1012,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "59/59本取得。RSS 503 www.youtube.com / 登録者 登録者数が見つからない"
+   "error": "62/62本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1212,32 +1230,32 @@
   ]
  },
  "threads": {
-  "asof": "2026-12-18 04:12 ",
+  "asof": "2026-12-19 04:10 ",
   "types": [
    {
     "type": "ちいかわ",
-    "posts": 168,
-    "avg_views": 894.8,
-    "avg_likes": 4.12,
+    "posts": 172,
+    "avg_views": 883.9,
+    "avg_likes": 4.03,
     "avg_replies": 0.19
    },
    {
     "type": "問いかけ",
-    "posts": 203,
-    "avg_views": 633.3,
-    "avg_likes": 4.13,
+    "posts": 205,
+    "avg_views": 630.2,
+    "avg_likes": 4.09,
     "avg_replies": 0.94
    },
    {
     "type": "その他",
-    "posts": 525,
-    "avg_views": 371.5,
-    "avg_likes": 0.77,
-    "avg_replies": 0.35
+    "posts": 534,
+    "avg_views": 375,
+    "avg_likes": 0.75,
+    "avg_replies": 0.36
    },
    {
     "type": "note誘導",
-    "posts": 808,
+    "posts": 809,
     "avg_views": 36.9,
     "avg_likes": 0.13,
     "avg_replies": 0
@@ -1280,7 +1298,7 @@
     "text": "映画ちいかわの新作タイトルは「人魚の島のひみつ」で、2026年夏の公開が予定され"
    },
    {
-    "views": 7319,
+    "views": 7321,
     "likes": 0,
     "posted": "2026-12-16",
     "type": "その他",
@@ -1348,36 +1366,50 @@
  "github": {
   "repos": [
    {
+    "repo": "note-draft-status",
+    "description": "note下書き状況",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-19"
+   },
+   {
     "repo": "claude-usage-reset",
     "description": "Claude利用制限リセット確認",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-18"
+    "pushed": "2026-12-19"
    },
    {
     "repo": "threads-auto-post",
     "description": "Threads自動投稿",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-18"
+    "pushed": "2026-12-19"
    },
    {
-    "repo": "animal-chat",
-    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "repo": "bm-pm06j4vwds",
+    "description": "bookmarks",
     "visibility": "公開",
     "language": "HTML",
-    "pushed": "2026-12-18"
+    "pushed": "2026-12-19"
    },
    {
     "repo": "linkedin-auto-post",
     "description": "LinkedIn自動投稿(note記事等)",
     "visibility": "非公開",
     "language": "PowerShell",
-    "pushed": "2026-12-18"
+    "pushed": "2026-12-19"
    },
    {
-    "repo": "note-draft-status",
-    "description": "note下書き状況",
+    "repo": "animal-chat",
+    "description": "猫キャラと話せるどうぶつチャット（天気・ニュース・猫の声）",
+    "visibility": "公開",
+    "language": "HTML",
+    "pushed": "2026-12-19"
+   },
+   {
+    "repo": "links",
+    "description": "小川祐介 リンク集",
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-18"
@@ -1388,13 +1420,6 @@
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-18"
-   },
-   {
-    "repo": "links",
-    "description": "小川祐介 リンク集",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-17"
    },
    {
     "repo": "crowdsourcing-activity",
@@ -1409,13 +1434,6 @@
     "visibility": "公開",
     "language": "HTML",
     "pushed": "2026-12-13"
-   },
-   {
-    "repo": "bm-pm06j4vwds",
-    "description": "bookmarks",
-    "visibility": "公開",
-    "language": "HTML",
-    "pushed": "2026-12-12"
    },
    {
     "repo": "github-info",
@@ -1462,10 +1480,6 @@
   ],
   "commits_daily": [
    {
-    "date": "2026-12-05",
-    "count": 7
-   },
-   {
     "date": "2026-12-06",
     "count": 7
    },
@@ -1483,11 +1497,11 @@
    },
    {
     "date": "2026-12-10",
-    "count": 112
+    "count": 9
    },
    {
     "date": "2026-12-11",
-    "count": 358
+    "count": 340
    },
    {
     "date": "2026-12-12",
@@ -1515,69 +1529,73 @@
    },
    {
     "date": "2026-12-18",
-    "count": 367
+    "count": 411
+   },
+   {
+    "date": "2026-12-19",
+    "count": 111
    }
   ],
   "recent": [
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
+    "source": "note-draft-status",
+    "text": "update status"
+   },
+   {
+    "date": "2026-12-19",
+    "source": "note-draft-status",
+    "text": "update status"
+   },
+   {
+    "date": "2026-12-19",
+    "source": "note-draft-status",
+    "text": "update status"
+   },
+   {
+    "date": "2026-12-19",
+    "source": "note-draft-status",
+    "text": "update status"
+   },
+   {
+    "date": "2026-12-19",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "claude-usage-reset",
     "text": "usage"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "move 2026-11-17_08.md"
+    "text": "move 2026-11-23_03.md"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "move 2026-11-17_08.md"
+    "text": "move 2026-11-23_03.md"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "x post 2026-11-17_08.md"
+    "text": "x post 2026-11-23_03.md"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "move 2026-11-17_07.md"
+    "text": "move 2026-11-23_02.md"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "move 2026-11-17_07.md"
+    "text": "move 2026-11-23_02.md"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "threads-auto-post",
-    "text": "x post 2026-11-17_07.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-17_06.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-17_06.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "x post 2026-11-17_06.md"
-   },
-   {
-    "date": "2026-12-18",
-    "source": "threads-auto-post",
-    "text": "move 2026-11-17_03.md"
+    "text": "x post 2026-11-23_02.md"
    }
   ]
  },
@@ -1647,7 +1665,8 @@
    "likes": 237,
    "asof": "2026-12-18",
    "account": "useraulri2k8vi",
-   "status": "ok"
+   "status": "error",
+   "error": "数字が見つからない(TikTok に止められた可能性)"
   }
  },
  "threads_account": {
@@ -1761,28 +1780,28 @@
   "peak": "木・水・月の21〜24時(各7.1〜7.2万人)"
  },
  "threads_auto": {
-  "asof": "2026-12-18 04:12",
-  "period": "11/18〜12/17(30日)",
+  "asof": "2026-12-19 04:10",
+  "period": "11/19〜12/18(30日)",
   "summary": [
    {
     "k": "閲覧数",
-    "v": 206177,
-    "c": "+6%"
+    "v": 198268,
+    "c": "+2%"
    },
    {
     "k": "いいね",
-    "v": 392,
-    "c": "-39%"
+    "v": 357,
+    "c": "-44%"
    },
    {
     "k": "返信",
-    "v": 35,
-    "c": "-71%"
+    "v": 34,
+    "c": "-72%"
    },
    {
     "k": "再投稿",
-    "v": 11,
-    "c": "+83%"
+    "v": 10,
+    "c": "+67%"
    },
    {
     "k": "引用",
@@ -1791,7 +1810,7 @@
    },
    {
     "k": "フォロワー数",
-    "v": 201,
+    "v": 203,
     "c": "—"
    }
   ],
