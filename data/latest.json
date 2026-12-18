@@ -651,7 +651,7 @@
    "asof": "2026-12-18",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1196,
+   "views": 1199,
    "videos": [
     {
      "series": "異世界デバッガー",
@@ -662,7 +662,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 48,
+     "views": 51,
      "id": "ETUyzV39dPE"
     },
     {
@@ -1658,13 +1658,12 @@
    }
   ],
   "profile": {
-   "followers": 787,
+   "followers": 790,
    "following": 861,
    "likes": 237,
-   "asof": "2026-12-17",
+   "asof": "2026-12-18",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
