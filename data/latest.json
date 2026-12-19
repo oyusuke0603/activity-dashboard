@@ -635,8 +635,20 @@
    "asof": "2026-12-19",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1254,
+   "views": 1259,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第17話 大雨で20年分の帳簿が水びたし→写しは10年前で止まっていた",
+     "views": 0,
+     "id": "7uadyuu5oUw"
+    },
+    {
+     "series": "異世界デバッガー",
+     "title": "第4話 どうして、それが欲しいんですか？",
+     "views": 5,
+     "id": "pqt2LrSRdC4"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第3話 全部は無理。先にやらないことを決める",
@@ -1012,7 +1024,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "62/62本取得。登録者 登録者数が見つからない"
+   "error": "0/64本取得。登録者 登録者数が見つからない / 7uadyuu5oUw 429 www.youtube.com / pqt2LrSRdC4 429 www.youtube.com / oiVJpHBj3Tc 429 www.youtube.com / lAyfmlvpbh0 429 www.youtube.com / hAsloKVr7EY 429 www.youtube.com / t_pP_zSSkaA 429 www.youtube.com / ETUyzV39dPE 429 www.youtube.com"
   }
  },
  "note": {
@@ -1662,11 +1674,10 @@
   "profile": {
    "followers": 790,
    "following": 861,
-   "likes": 237,
-   "asof": "2026-12-18",
+   "likes": 241,
+   "asof": "2026-12-19",
    "account": "useraulri2k8vi",
-   "status": "error",
-   "error": "数字が見つからない(TikTok に止められた可能性)"
+   "status": "ok"
   }
  },
  "threads_account": {
