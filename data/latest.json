@@ -632,39 +632,39 @@
    }
   ],
   "public": {
-   "asof": "2026-12-19",
+   "asof": "2026-12-20",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1259,
+   "views": 1349,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第17話 大雨で20年分の帳簿が水びたし→写しは10年前で止まっていた",
-     "views": 0,
+     "views": 46,
      "id": "7uadyuu5oUw"
     },
     {
      "series": "異世界デバッガー",
      "title": "第4話 どうして、それが欲しいんですか？",
-     "views": 5,
+     "views": 17,
      "id": "pqt2LrSRdC4"
     },
     {
      "series": "異世界デバッガー",
      "title": "第3話 全部は無理。先にやらないことを決める",
-     "views": 43,
+     "views": 45,
      "id": "oiVJpHBj3Tc"
     },
     {
      "series": "異世界デバッガー",
      "title": "第4話 要望が1時間ごとに変わる呪い",
-     "views": 2,
+     "views": 6,
      "id": "lAyfmlvpbh0"
     },
     {
      "series": "異世界デバッガー",
      "title": "第16話 「僕、そんな手紙書いてないよ」偽の手紙で金貨百枚が消えた",
-     "views": 2,
+     "views": 20,
      "id": "hAsloKVr7EY"
     },
     {
@@ -676,7 +676,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第2話 300年放置の結界を、10秒で再起動",
-     "views": 56,
+     "views": 60,
      "id": "ETUyzV39dPE"
     },
     {
@@ -700,13 +700,13 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 無限ループするスライム",
-     "views": 86,
+     "views": 89,
      "id": "HlG5p55XcLU"
     },
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 84,
+     "views": 85,
      "id": "05xj2sMD5Xo"
     },
     {
@@ -1024,7 +1024,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "0/64本取得。登録者 登録者数が見つからない / 7uadyuu5oUw 429 www.youtube.com / pqt2LrSRdC4 429 www.youtube.com / oiVJpHBj3Tc 429 www.youtube.com / lAyfmlvpbh0 429 www.youtube.com / hAsloKVr7EY 429 www.youtube.com / t_pP_zSSkaA 429 www.youtube.com / ETUyzV39dPE 429 www.youtube.com"
+   "error": "64/64本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1672,10 +1672,10 @@
    }
   ],
   "profile": {
-   "followers": 790,
+   "followers": 789,
    "following": 861,
-   "likes": 241,
-   "asof": "2026-12-19",
+   "likes": 243,
+   "asof": "2026-12-20",
    "account": "useraulri2k8vi",
    "status": "ok"
   }
