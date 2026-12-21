@@ -1028,13 +1028,13 @@
   }
  },
  "note": {
-  "asof": "2026-12-16 09:10",
+  "asof": "2026-12-21 10:43",
   "summary": {
-   "impressions": 118342,
-   "pageviews": 5174,
-   "likes": 412,
-   "comments": 3,
-   "sales": 700,
+   "impressions": 134686,
+   "pageviews": 5530,
+   "likes": 526,
+   "comments": 6,
+   "sales": 1000,
    "unpaid": 800,
    "this_month": 0
   },
@@ -1079,27 +1079,27 @@
   "sources": [
    {
     "source": "Threads",
-    "pv": 1726
+    "pv": 1852
    },
    {
     "source": "note.com",
-    "pv": 1241
+    "pv": 1310
    },
    {
     "source": "no referrer",
-    "pv": 962
+    "pv": 1014
    },
    {
     "source": "Bing",
-    "pv": 665
+    "pv": 708
    },
    {
     "source": "Google",
-    "pv": 613
+    "pv": 639
    },
    {
     "source": "Yahoo! JAPAN",
-    "pv": 160
+    "pv": 158
    },
    {
     "source": "DuckDuckGo",
@@ -1107,24 +1107,22 @@
    },
    {
     "source": "Facebook",
-    "pv": 22
+    "pv": 25
    },
    {
     "source": "X",
-    "pv": 17
+    "pv": 18
    },
    {
-    "source": "その他",
-    "pv": 26
-   }
+        "source": "chatgpt.com",
+        "pv": 12
+      },
+      {
+        "source": "その他",
+        "pv": 47
+      }
   ],
   "articles": [
-   {
-    "title": "設備・運営基準違反でまさかの処分。熊本のグループホーム運営法人に熊本県が下した指定取り消しの中身",
-    "impressions": 32,
-    "pv": 421,
-    "likes": 0
-   },
    {
     "title": "サーバー500台が一斉停止、バックアップごと暗号化。大阪公立大学ランサムウェア、13万人分情報の行方",
     "impressions": 40,
@@ -1238,7 +1236,13 @@
     "impressions": 109,
     "pv": 28,
     "likes": 0
-   }
+   },
+      {
+        "title": "「世界初」と言われる理由は、あえて\"人\"だったからだった。ミズノ「HUMAN ROBOT」が見せた、人型に賭ける本当の狙い",
+        "impressions": 3,
+        "pv": 27,
+        "likes": 0
+      }
   ]
  },
  "threads": {
