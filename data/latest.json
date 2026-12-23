@@ -1035,13 +1035,13 @@
    "likes": 620,
    "comments": 7,
    "sales": 1000,
-   "unpaid": 800,
-   "this_month": 0
+   "unpaid": 0,
+   "this_month": 700
   },
   "sales": [
    {
     "month": "2026年12月",
-    "amount": 0,
+    "amount": 700,
     "fees": null,
     "status": "今月分(集計中)"
    },
@@ -1049,13 +1049,13 @@
     "month": "2026年11月",
     "amount": 600,
     "fees": null,
-    "status": "確定(2件)"
+    "status": "振込作業中(12/25予定)"
    },
    {
     "month": "2026年10月",
     "amount": 800,
     "fees": 126,
-    "status": "未振込"
+    "status": "振込作業中(12/25予定)"
    },
    {
     "month": "2026年9月",
@@ -1078,48 +1078,44 @@
   ],
   "sources": [
    {
-    "source": "Threads",
-    "pv": 1852
-   },
-   {
     "source": "note.com",
-    "pv": 1310
+    "pv": 1407
    },
    {
     "source": "no referrer",
-    "pv": 1014
+    "pv": 1316
    },
    {
-    "source": "Bing",
-    "pv": 708
+    "source": "Threads",
+    "pv": 1190
    },
    {
     "source": "Google",
-    "pv": 639
+    "pv": 833
+   },
+   {
+    "source": "Bing",
+    "pv": 611
    },
    {
     "source": "Yahoo! JAPAN",
-    "pv": 158
+    "pv": 210
    },
    {
     "source": "DuckDuckGo",
-    "pv": 30
+    "pv": 26
    },
    {
     "source": "Facebook",
-    "pv": 25
+    "pv": 22
    },
    {
     "source": "X",
-    "pv": 18
-   },
-   {
-    "source": "chatgpt.com",
     "pv": 12
    },
    {
     "source": "その他",
-    "pv": 47
+    "pv": 36
    }
   ],
   "articles": [
