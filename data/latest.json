@@ -632,21 +632,21 @@
    }
   ],
   "public": {
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1359,
+   "views": 1368,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第17話 大雨で20年分の帳簿が水びたし→写しは10年前で止まっていた",
-     "views": 46,
+     "views": 49,
      "id": "7uadyuu5oUw"
     },
     {
      "series": "異世界デバッガー",
      "title": "第4話 どうして、それが欲しいんですか？",
-     "views": 21,
+     "views": 22,
      "id": "pqt2LrSRdC4"
     },
     {
@@ -700,19 +700,19 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 無限ループするスライム",
-     "views": 89,
+     "views": 90,
      "id": "HlG5p55XcLU"
     },
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 85,
+     "views": 86,
      "id": "05xj2sMD5Xo"
     },
     {
      "series": "異世界デバッガー",
      "title": "第14話 魔王の「3日でできるか？」に「わしなら3日じゃ」と答えた結果、数えたら",
-     "views": 4,
+     "views": 5,
      "id": "11yV_0t94rk"
     },
     {
@@ -952,7 +952,7 @@
     {
      "series": "ブラウザゲーム",
      "title": "タイピングゲーム(動物編)",
-     "views": 10,
+     "views": 11,
      "id": "mnzrorbsE7A"
     },
     {
@@ -1006,7 +1006,7 @@
     {
      "series": "ブラウザゲーム",
      "title": "ビンゴゲーム(球体のみ)",
-     "views": 18,
+     "views": 19,
      "id": "FCI6asqFTV8"
     },
     {
@@ -1679,7 +1679,7 @@
    "followers": 795,
    "following": 861,
    "likes": 243,
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "account": "useraulri2k8vi",
    "status": "ok"
   }
