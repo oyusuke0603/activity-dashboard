@@ -25,9 +25,17 @@ jobs:
           GH_TOKEN: ${{ secrets.DASH_GH_TOKEN }}
           WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: node scripts/update.mjs
+      - name: Threadsダッシュボード用のデータを取り込む
+        env:
+          GH_TOKEN: ${{ secrets.DASH_GH_TOKEN }}
+        run: |
+          mkdir -p data/threads
+          for f in insights.csv account_insights.json; do
+            gh api "repos/oyusuke0603/threads-auto-post/contents/$f" -H "Accept: application/vnd.github.raw+json" > "data/threads/$f.tmp" && mv "data/threads/$f.tmp" "data/threads/$f" || rm -f "data/threads/$f.tmp"
+          done
       - name: 変更があればコミット
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json
+          git add data/latest.json data/threads
           git diff --cached --quiet || (git commit -m "auto: update dashboard data" && git push)
