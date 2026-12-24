@@ -632,10 +632,10 @@
    }
   ],
   "public": {
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1368,
+   "views": 1371,
    "videos": [
     {
      "series": "異世界デバッガー",
@@ -652,7 +652,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第3話 全部は無理。先にやらないことを決める",
-     "views": 47,
+     "views": 48,
      "id": "oiVJpHBj3Tc"
     },
     {
@@ -706,7 +706,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 その呪文、順番が逆です",
-     "views": 86,
+     "views": 87,
      "id": "05xj2sMD5Xo"
     },
     {
@@ -832,7 +832,7 @@
     {
      "series": "闘病記",
      "title": "第1回 8歳で脳腫瘍、13時間半の大手術",
-     "views": 74,
+     "views": 75,
      "id": "WVtOaPR7dQI"
     },
     {
@@ -1720,10 +1720,10 @@
    }
   ],
   "profile": {
-   "followers": 795,
+   "followers": 796,
    "following": 861,
    "likes": 243,
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "account": "useraulri2k8vi",
    "status": "ok"
   }
