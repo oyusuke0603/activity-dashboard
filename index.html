@@ -98,7 +98,7 @@
 
   <section class="blk" id="sns">
     <h2>SNS活動ダッシュボード</h2>
-    <p class="sub">Instagram・Threads・TikTok の反応。</p>
+    <p class="sub">Instagram・TikTok の反応。Threads は専用ダッシュボードへ。</p>
     <div class="grid" id="sns-grid"></div>
   </section>
 
@@ -245,22 +245,11 @@
     );
 
     const sg = document.getElementById('sns-grid');
-    const totalPosts = sum(th.types, (x) => x.posts);
     sg.append(
       card('Instagram 日別リーチ', '過去30日。リーチの多い上位7日と、その他', pie(ig.daily, 'date', 'reach')),
       card('Instagram シリーズ別', 'リール(30日)', table([{ t: 'シリーズ', k: 'series' }, { t: '本数', k: 'n', num: 1 }, { t: '再生', k: 'views', num: 1, bar: 1, f: N.format }, { t: '1本あたり', k: 'avg', num: 1, f: N.format }],
         Object.values(ig.reels.reduce((m, r) => { const g = m[r.series] ??= { series: r.series, n: 0, views: 0 }; g.n++; g.views += +r.views; return m; }, {})).map((g) => ({ ...g, avg: Math.round(g.views / g.n) })).sort((a, b) => b.views - a.views))),
-      ...(d.threads_account ? [
-        card('Threads アカウント全体', `${d.threads_account.period}。フォロワー ${N.format(d.threads_account.viewers.followers)} / フォロワー以外 ${N.format(d.threads_account.viewers.non_followers)}(閲覧者内訳)。Threads インサイトPDFから(${d.threads_account.asof})`, table([{ t: '指標', k: 'k' }, { t: '数', k: 'v', num: 1, f: N.format }, { t: '前期間比', k: 'c', num: 1 }], d.threads_account.summary)),
-        card('Threads 閲覧者の年齢', '閲覧者の割合(%)', pie(d.threads_account.age, 'age', 'pct', { fmtX: String })),
-        card('Threads 閲覧者の関心・地域', `最もアクティブ: ${d.threads_account.peak}`, table([{ t: '関心・コミュニティ', k: 'name' }, { t: '閲覧者', k: 'viewers', num: 1, bar: 1, f: N.format }], d.threads_account.interests))
-      ] : []),
-      ...(d.threads_auto ? [
-        card('Threads アカウント全体(自動)', `${d.threads_auto.period}。前の30日との比較。Threads から毎日自動で取得(${d.threads_auto.asof})`, table([{ t: '指標', k: 'k' }, { t: '数', k: 'v', num: 1, f: N.format }, { t: '前期間比', k: 'c', num: 1 }], d.threads_auto.summary)),
-        ...(d.threads_auto.age && d.threads_auto.age.length ? [card('Threads フォロワーの年齢', 'フォロワーの割合(%)', pie(d.threads_auto.age, 'age', 'pct', { fmtX: String }))] : [])
-      ] : []),
-      card('Threads 型別の反応', `${N.format(totalPosts)}件(${th.asof} 時点)`, table([{ t: '型', k: 'type' }, { t: '件数', k: 'posts', num: 1 }, { t: '平均views', k: 'avg_views', num: 1, bar: 1, f: F1.format }, { t: '平均いいね', k: 'avg_likes', num: 1 }], th.types)),
-      card('Threads views 上位', '冒頭の一部', table([{ t: '投稿', k: 'text', f: (v, r) => `${md(r.posted)} ${v}` }, { t: 'views', k: 'views', num: 1, f: N.format }, { t: 'いいね', k: 'likes', num: 1 }], th.top)),
+      h('a', { class: 'card', href: 'https://oyusuke0603.github.io/threads-dashboard/', target: '_blank', rel: 'noopener', style: 'text-decoration:none;color:inherit' }, h('h3', {}, 'Threads の数字は専用ダッシュボードへ →'), h('p', { class: 'sub' }, 'アカウント全体・閲覧者・型別・時間帯別・上位投稿をまとめています。')),
       card('TikTok 日別の動画再生', `1日が7日合計に占める割合。TikTok Studio の CSV から(${tk.asof})`, pie(tk.daily, 'date', 'views')),
       card('TikTok 日別の反応', '', table([{ t: '日', k: 'date', f: md }, { t: '再生', k: 'views', num: 1 }, { t: 'プロフィール', k: 'profile_views', num: 1 }, { t: 'いいね', k: 'likes', num: 1 }, { t: 'コメント', k: 'comments', num: 1 }, { t: 'シェア', k: 'shares', num: 1 }], tk.daily)),
       card('Instagram リール一覧', '公開順', table([{ t: '日', k: 'date', f: md }, { t: '内容', k: 'title' }, { t: '再生', k: 'views', num: 1, f: N.format }, { t: 'いいね', k: 'likes', num: 1 }], ig.reels))
@@ -280,7 +269,7 @@
     );
 
 
-    document.getElementById('foot').textContent = '自動更新: Threads・Instagram(3時間ごと。Threads のアカウント全体は1日1回)。YouTube の登録者・再生数と TikTok のフォロワーなどは公開ページから1日1回。手動更新: note・Amazon・YouTube Studio の数字・TikTok の日別の数字。';
+    document.getElementById('foot').textContent = '自動更新: Instagram(3時間ごと。Threads の数字は専用ダッシュボードで更新)。YouTube の登録者・再生数と TikTok のフォロワーなどは公開ページから1日1回。手動更新: note・Amazon・YouTube Studio の数字・TikTok の日別の数字。';
   }).catch((e) => { document.getElementById('stamp').textContent = 'データを読み込めませんでした: ' + e.message; });
 
   const root = document.documentElement;
