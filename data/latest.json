@@ -254,7 +254,7 @@
     "watch_hours": 0.13,
     "subs": 0,
     "impressions": 349,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -287,7 +287,7 @@
     "watch_hours": 0.06,
     "subs": 0,
     "impressions": 447,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -309,7 +309,7 @@
     "watch_hours": 0.03,
     "subs": 0,
     "impressions": 272,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -331,7 +331,7 @@
     "watch_hours": 0.03,
     "subs": 0,
     "impressions": 220,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -342,7 +342,7 @@
     "watch_hours": 0.02,
     "subs": 0,
     "impressions": 489,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -416,7 +416,7 @@
     "published": "2026-12-11",
     "length": 532,
     "views": 8,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 77,
     "ctr": 1.3
@@ -427,10 +427,10 @@
     "published": "2026-11-16",
     "length": 493,
     "views": 6,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 55,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -438,10 +438,10 @@
     "published": "2026-12-18",
     "length": 54,
     "views": 6,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 376,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -452,7 +452,7 @@
     "watch_hours": 0.08,
     "subs": 0,
     "impressions": 77,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -471,10 +471,10 @@
     "published": "2026-12-14",
     "length": 616,
     "views": 4,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 77,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "異世界デバッガー",
@@ -496,7 +496,7 @@
     "watch_hours": 0.01,
     "subs": 0,
     "impressions": 50,
-    "ctr": 4.0
+    "ctr": 4
    },
    {
     "series": "ブラウザゲーム",
@@ -515,10 +515,10 @@
     "published": "2026-07-28",
     "length": 82,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 8,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "ブラウザゲーム",
@@ -526,10 +526,10 @@
     "published": "2026-06-12",
     "length": 35,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 5,
-    "ctr": 20.0
+    "ctr": 20
    },
    {
     "series": "ブラウザゲーム",
@@ -537,7 +537,7 @@
     "published": "2026-06-12",
     "length": 63,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 78,
     "ctr": 1.28
@@ -548,10 +548,10 @@
     "published": "2026-10-23",
     "length": 521,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 14,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "ブラウザゲーム",
@@ -559,10 +559,10 @@
     "published": "2026-06-12",
     "length": 43,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 7,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "ブラウザゲーム",
@@ -570,10 +570,10 @@
     "published": "2026-06-12",
     "length": 64,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 27,
-    "ctr": 0.0
+    "ctr": 0
    },
    {
     "series": "ブラウザゲーム",
@@ -592,18 +592,24 @@
     "published": "2026-10-24",
     "length": 574,
     "views": 1,
-    "watch_hours": 0.0,
+    "watch_hours": 0,
     "subs": 0,
     "impressions": 19,
-    "ctr": 0.0
+    "ctr": 0
    }
   ],
   "public": {
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1371,
+   "views": 1374,
    "videos": [
+    {
+     "series": "異世界デバッガー",
+     "title": "第18話 王様が新人に「王宮の全部の鍵」を渡した結果",
+     "views": 0,
+     "id": "SCZ1b3JMnxo"
+    },
     {
      "series": "異世界デバッガー",
      "title": "第17話 大雨で20年分の帳簿が水びたし→写しは10年前で止まっていた",
@@ -613,7 +619,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第4話 どうして、それが欲しいんですか？",
-     "views": 22,
+     "views": 23,
      "id": "pqt2LrSRdC4"
     },
     {
@@ -667,7 +673,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第1話 無限ループするスライム",
-     "views": 90,
+     "views": 91,
      "id": "HlG5p55XcLU"
     },
     {
@@ -703,7 +709,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第10話 300回決まらない会議を28分で",
-     "views": 9,
+     "views": 10,
      "id": "OM_0UPi-tFU"
     },
     {
@@ -991,7 +997,7 @@
    ],
    "channel_id": "UCBx_LFuWQOR5dCeL3rDF1iA",
    "status": "error",
-   "error": "64/64本取得。登録者 登録者数が見つからない"
+   "error": "65/65本取得。登録者 登録者数が見つからない"
   }
  },
  "note": {
@@ -1690,7 +1696,7 @@
    "followers": 796,
    "following": 861,
    "likes": 243,
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "account": "useraulri2k8vi",
    "status": "ok"
   }
