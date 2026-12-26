@@ -599,27 +599,27 @@
    }
   ],
   "public": {
-   "asof": "2026-12-25",
+   "asof": "2026-12-26",
    "subs": 5,
    "channel_videos": 1,
-   "views": 1374,
+   "views": 1394,
    "videos": [
     {
      "series": "異世界デバッガー",
      "title": "第18話 王様が新人に「王宮の全部の鍵」を渡した結果",
-     "views": 0,
+     "views": 14,
      "id": "SCZ1b3JMnxo"
     },
     {
      "series": "異世界デバッガー",
      "title": "第17話 大雨で20年分の帳簿が水びたし→写しは10年前で止まっていた",
-     "views": 49,
+     "views": 50,
      "id": "7uadyuu5oUw"
     },
     {
      "series": "異世界デバッガー",
      "title": "第4話 どうして、それが欲しいんですか？",
-     "views": 23,
+     "views": 25,
      "id": "pqt2LrSRdC4"
     },
     {
@@ -685,13 +685,13 @@
     {
      "series": "異世界デバッガー",
      "title": "第14話 魔王の「3日でできるか？」に「わしなら3日じゃ」と答えた結果、数えたら",
-     "views": 5,
+     "views": 6,
      "id": "11yV_0t94rk"
     },
     {
      "series": "異世界デバッガー",
      "title": "第13話 王様の「ちょっとだけ」で王都が真っ暗に",
-     "views": 8,
+     "views": 9,
      "id": "yoz12bbcO0w"
     },
     {
@@ -703,7 +703,7 @@
     {
      "series": "異世界デバッガー",
      "title": "第11話 質問できない新人と「15分ルール」",
-     "views": 18,
+     "views": 19,
      "id": "nHeOqGYpU70"
     },
     {
@@ -1696,7 +1696,7 @@
    "followers": 796,
    "following": 861,
    "likes": 243,
-   "asof": "2026-12-25",
+   "asof": "2026-12-26",
    "account": "useraulri2k8vi",
    "status": "ok"
   }
